@@ -1,0 +1,2371 @@
+[
+ {
+  "id": "2104.00513",
+  "version": "2104.00513v1",
+  "title": "Auto-KWS 2021 Challenge: Task, Datasets, and Baselines",
+  "published": "2021-03-31",
+  "updated": "2021-03-31",
+  "authors": [
+   "Jingsong Wang",
+   "Yuxuan He",
+   "Chunyu Zhao",
+   "Qijie Shao",
+   "Wei-Wei Tu",
+   "Tom Ko",
+   "Hung-yi Lee",
+   "Lei Xie"
+  ],
+  "categories": [
+   "cs.SD",
+   "cs.AI"
+  ],
+  "comment": "5 pages, 2 figures",
+  "journal": "",
+  "abstract": "Auto-KWS 2021 challenge calls for automated machine learning (AutoML) solutions to automate the process of applying machine learning to a customized keyword spotting task. Compared with other keyword spotting tasks, Auto-KWS challenge has the following three characteristics: 1) The challenge focuses on the problem of customized keyword spotting, where the target device can only be awakened by an enrolled speaker with his specified keyword. The speaker can use any language and accent to define his keyword. 2) All dataset of the challenge is recorded in realistic environment. It is to simulate different user scenarios. 3) Auto-KWS is a \"code competition\", where participants need to submit AutoML solutions, then the platform automatically runs the enrollment and prediction steps with the submitted code.This challenge aims at promoting the development of a more personalized and flexible keyword spotting system. Two baseline systems are provided to all participants as references.",
+  "url": "https://arxiv.org/abs/2104.00513",
+  "pdf": "https://arxiv.org/pdf/2104.00513",
+  "category": "0-survey",
+  "file": "2021-03_Auto-KWS-2021-Challenge-Task-Datasets-and-Baselines_2104.00513.pdf",
+  "pid": "P01",
+  "venue_short": "arXiv 预印本（Auto-KWS 2021 挑战赛报告）"
+ },
+ {
+  "id": "2506.11169",
+  "version": "2506.11169v1",
+  "title": "Advances in Small-Footprint Keyword Spotting: A Comprehensive Review of Efficient Models and Algorithms",
+  "published": "2025-06-12",
+  "updated": "2025-06-12",
+  "authors": [
+   "Soumen Garai",
+   "Suman Samui"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.SD"
+  ],
+  "comment": "61 pages, 21 figures",
+  "journal": "Neurocomputing, Volume 695, 2026, 134028, ISSN 0925-2312",
+  "abstract": "Small-Footprint Keyword Spotting (SF-KWS) has gained popularity in today's landscape of smart voice-activated devices, smartphones, and Internet of Things (IoT) applications. This surge is attributed to the advancements in Deep Learning, enabling the identification of predefined words or keywords from a continuous stream of words. To implement the SF-KWS model on edge devices with low power and limited memory in real-world scenarios, a efficient Tiny Machine Learning (TinyML) framework is essential. In this study, we explore seven distinct categories of techniques namely, Model Architecture, Learning Techniques, Model Compression, Attention Awareness Architecture, Feature Optimization, Neural Network Search, and Hybrid Approaches, which are suitable for developing an SF-KWS system. This comprehensive overview will serve as a valuable resource for those looking to understand, utilize, or contribute to the field of SF-KWS. The analysis conducted in this work enables the identification of numerous potential research directions, encompassing insights from automatic speech recognition research and those specifically pertinent to the realm of spoken SF-KWS.",
+  "url": "https://arxiv.org/abs/2506.11169",
+  "pdf": "https://arxiv.org/pdf/2506.11169",
+  "category": "0-survey",
+  "file": "2025-06_Advances-in-Small-Footprint-Keyword-Spotting-A-Comprehensive_2506.11169.pdf",
+  "pid": "P02",
+  "venue_short": "arXiv 预印本（综述）"
+ },
+ {
+  "id": "2108.01704",
+  "version": "2108.01704v1",
+  "title": "Bifocal Neural ASR: Exploiting Keyword Spotting for Inference Optimization",
+  "published": "2021-08-03",
+  "updated": "2021-08-03",
+  "authors": [
+   "Jonathan Macoskey",
+   "Grant P. Strimel",
+   "Ariya Rastrow"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.SD"
+  ],
+  "comment": "Accepted at ICASSP 2021",
+  "journal": "",
+  "abstract": "We present Bifocal RNN-T, a new variant of the Recurrent Neural Network Transducer (RNN-T) architecture designed for improved inference time latency on speech recognition tasks. The architecture enables a dynamic pivot for its runtime compute pathway, namely taking advantage of keyword spotting to select which component of the network to execute for a given audio frame. To accomplish this, we leverage a recurrent cell we call the Bifocal LSTM (BFLSTM), which we detail in the paper. The architecture is compatible with other optimization strategies such as quantization, sparsification, and applying time-reduction layers, making it especially applicable for deployed, real-time speech recognition settings. We present the architecture and report comparative experimental results on voice-assistant speech recognition tasks. Specifically, we show our proposed Bifocal RNN-T can improve inference cost by 29.1% with matching word error rates and only a minor increase in memory size.",
+  "url": "https://arxiv.org/abs/2108.01704",
+  "pdf": "https://arxiv.org/pdf/2108.01704",
+  "category": "1-asrdec",
+  "file": "2021-08_Bifocal-Neural-ASR-Exploiting-Keyword-Spotting-for-Inference_2108.01704.pdf",
+  "venue_short": "ICASSP 2021",
+  "pid": "P03"
+ },
+ {
+  "id": "2108.10357",
+  "version": "2108.10357v1",
+  "title": "End-to-End Open Vocabulary Keyword Search",
+  "published": "2021-08-23",
+  "updated": "2021-08-23",
+  "authors": [
+   "Bolaji Yusuf",
+   "Alican Gok",
+   "Batuhan Gundogdu",
+   "Murat Saraclar"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.CL",
+   "cs.SD"
+  ],
+  "comment": "Interspeech 2021",
+  "journal": "",
+  "abstract": "Recently, neural approaches to spoken content retrieval have become popular. However, they tend to be restricted in their vocabulary or in their ability to deal with imbalanced test settings. These restrictions limit their applicability in keyword search, where the set of queries is not known beforehand, and where the system should return not just whether an utterance contains a query but the exact location of any such occurrences. In this work, we propose a model directly optimized for keyword search. The model takes a query and an utterance as input and returns a sequence of probabilities for each frame of the utterance of the query having occurred in that frame. Experiments show that the proposed model not only outperforms similar end-to-end models on a task where the ratio of positive and negative trials is artificially balanced, but it is also able to deal with the far more challenging task of keyword search with its inherent imbalance. Furthermore, using our system to rescore the outputs an LVCSR-based keyword search system leads to significant improvements on the latter.",
+  "url": "https://arxiv.org/abs/2108.10357",
+  "pdf": "https://arxiv.org/pdf/2108.10357",
+  "category": "1-asrdec",
+  "file": "2021-08_End-to-End-Open-Vocabulary-Keyword-Search_2108.10357.pdf",
+  "venue_short": "Interspeech 2021",
+  "pid": "P04"
+ },
+ {
+  "id": "2210.11588",
+  "version": "2210.11588v3",
+  "title": "Anchored Speech Recognition with Neural Transducers",
+  "published": "2022-10-20",
+  "updated": "2023-03-29",
+  "authors": [
+   "Desh Raj",
+   "Junteng Jia",
+   "Jay Mahadeokar",
+   "Chunyang Wu",
+   "Niko Moritz",
+   "Xiaohui Zhang",
+   "Ozlem Kalinli"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.SD"
+  ],
+  "comment": "To appear at IEEE ICASSP 2023",
+  "journal": "",
+  "abstract": "Neural transducers have achieved human level performance on standard speech recognition benchmarks. However, their performance significantly degrades in the presence of cross-talk, especially when the primary speaker has a low signal-to-noise ratio. Anchored speech recognition refers to a class of methods that use information from an anchor segment (e.g., wake-words) to recognize device-directed speech while ignoring interfering background speech. In this paper, we investigate anchored speech recognition to make neural transducers robust to background speech. We extract context information from the anchor segment with a tiny auxiliary network, and use encoder biasing and joiner gating to guide the transducer towards the target speech. Moreover, to improve the robustness of context embedding extraction, we propose auxiliary training objectives to disentangle lexical content from speaking style. We evaluate our methods on synthetic LibriSpeech-based mixtures comprising several SNR and overlap conditions; they improve relative word error rates by 19.6% over a strong baseline, when averaged over all conditions.",
+  "url": "https://arxiv.org/abs/2210.11588",
+  "pdf": "https://arxiv.org/pdf/2210.11588",
+  "category": "1-asrdec",
+  "file": "2022-10_Anchored-Speech-Recognition-with-Neural-Transducers_2210.11588.pdf",
+  "venue_short": "ICASSP 2023",
+  "pid": "P05"
+ },
+ {
+  "id": "2211.06478",
+  "version": "2211.06478v1",
+  "title": "Exploring Sequence-to-Sequence Transformer-Transducer Models for Keyword Spotting",
+  "published": "2022-11-11",
+  "updated": "2022-11-11",
+  "authors": [
+   "Beltrán Labrador",
+   "Guanlong Zhao",
+   "Ignacio López Moreno",
+   "Angelo Scorza Scarpati",
+   "Liam Fowl",
+   "Quan Wang"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.LG",
+   "cs.SD"
+  ],
+  "comment": "",
+  "journal": "",
+  "abstract": "In this paper, we present a novel approach to adapt a sequence-to-sequence Transformer-Transducer ASR system to the keyword spotting (KWS) task. We achieve this by replacing the keyword in the text transcription with a special token <kw> and training the system to detect the <kw> token in an audio stream. At inference time, we create a decision function inspired by conventional KWS approaches, to make our approach more suitable for the KWS task. Furthermore, we introduce a specific keyword spotting loss by adapting the sequence-discriminative Minimum Bayes-Risk training technique. We find that our approach significantly outperforms ASR based KWS systems. When compared with a conventional keyword spotting system, our proposal has similar performance while bringing the advantages and flexibility of sequence-to-sequence training. Additionally, when combined with the conventional KWS system, our approach can improve the performance at any operation point.",
+  "url": "https://arxiv.org/abs/2211.06478",
+  "pdf": "https://arxiv.org/pdf/2211.06478",
+  "category": "1-asrdec",
+  "file": "2022-11_Exploring-Sequence-to-Sequence-Transformer-Transducer-Models_2211.06478.pdf",
+  "venue_short": "arXiv 预印本（Amazon Alexa）",
+  "pid": "P06"
+ },
+ {
+  "id": "2302.08950",
+  "version": "2302.08950v3",
+  "title": "Handling the Alignment for Wake Word Detection: A Comparison Between Alignment-Based, Alignment-Free and Hybrid Approaches",
+  "published": "2023-02-17",
+  "updated": "2023-06-07",
+  "authors": [
+   "Vinicius Ribeiro",
+   "Yiteng Huang",
+   "Yuan Shangguan",
+   "Zhaojun Yang",
+   "Li Wan",
+   "Ming Sun"
+  ],
+  "categories": [
+   "cs.CL",
+   "cs.SD",
+   "eess.AS"
+  ],
+  "comment": "Accepted to Interspeech 2023",
+  "journal": "",
+  "abstract": "Wake word detection exists in most intelligent homes and portable devices. It offers these devices the ability to \"wake up\" when summoned at a low cost of power and computing. This paper focuses on understanding alignment's role in developing a wake-word system that answers a generic phrase. We discuss three approaches. The first is alignment-based, where the model is trained with frame-wise cross-entropy. The second is alignment-free, where the model is trained with CTC. The third, proposed by us, is a hybrid solution in which the model is trained with a small set of aligned data and then tuned with a sizeable unaligned dataset. We compare the three approaches and evaluate the impact of the different aligned-to-unaligned ratios for hybrid training. Our results show that the alignment-free system performs better than the alignment-based for the target operating point, and with a small fraction of the data (20%), we can train a model that complies with our initial constraints.",
+  "url": "https://arxiv.org/abs/2302.08950",
+  "pdf": "https://arxiv.org/pdf/2302.08950",
+  "category": "1-asrdec",
+  "file": "2023-02_Handling-the-Alignment-for-Wake-Word-Detection-A-Comparison_2302.08950.pdf",
+  "venue_short": "Interspeech 2023",
+  "pid": "P07"
+ },
+ {
+  "id": "2304.01905",
+  "version": "2304.01905v2",
+  "title": "Dual-Attention Neural Transducers for Efficient Wake Word Spotting in Speech Recognition",
+  "published": "2023-04-03",
+  "updated": "2023-04-05",
+  "authors": [
+   "Saumya Y. Sahai",
+   "Jing Liu",
+   "Thejaswi Muniyappa",
+   "Kanthashree M. Sathyendra",
+   "Anastasios Alexandridis",
+   "Grant P. Strimel",
+   "Ross McGowan",
+   "Ariya Rastrow",
+   "Feng-Ju Chang",
+   "Athanasios Mouchtaris",
+   "Siegfried Kunzmann"
+  ],
+  "categories": [
+   "cs.SD",
+   "cs.CL",
+   "cs.LG",
+   "eess.AS"
+  ],
+  "comment": "Accepted to Proc. IEEE ICASSP 2023",
+  "journal": "",
+  "abstract": "We present dual-attention neural biasing, an architecture designed to boost Wake Words (WW) recognition and improve inference time latency on speech recognition tasks. This architecture enables a dynamic switch for its runtime compute paths by exploiting WW spotting to select which branch of its attention networks to execute for an input audio frame. With this approach, we effectively improve WW spotting accuracy while saving runtime compute cost as defined by floating point operations (FLOPs). Using an in-house de-identified dataset, we demonstrate that the proposed dual-attention network can reduce the compute cost by $90\\%$ for WW audio frames, with only $1\\%$ increase in the number of parameters. This architecture improves WW F1 score by $16\\%$ relative and improves generic rare word error rate by $3\\%$ relative compared to the baselines.",
+  "url": "https://arxiv.org/abs/2304.01905",
+  "pdf": "https://arxiv.org/pdf/2304.01905",
+  "category": "1-asrdec",
+  "file": "2023-04_Dual-Attention-Neural-Transducers-for-Efficient-Wake-Word-Sp_2304.01905.pdf",
+  "venue_short": "ICASSP 2023",
+  "pid": "P08"
+ },
+ {
+  "id": "2308.08027",
+  "version": "2308.08027v1",
+  "title": "End-to-End Open Vocabulary Keyword Search With Multilingual Neural Representations",
+  "published": "2023-08-15",
+  "updated": "2023-08-15",
+  "authors": [
+   "Bolaji Yusuf",
+   "Jan Cernocky",
+   "Murat Saraclar"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.CL",
+   "cs.SD"
+  ],
+  "comment": "Accepted by IEEE/ACM Transactions on Audio, Speech and Language Processing (TASLP), 2023",
+  "journal": "in IEEE/ACM Transactions on Audio, Speech, and Language Processing, vol. 31, pp. 3070-3080, 2023",
+  "abstract": "Conventional keyword search systems operate on automatic speech recognition (ASR) outputs, which causes them to have a complex indexing and search pipeline. This has led to interest in ASR-free approaches to simplify the search procedure. We recently proposed a neural ASR-free keyword search model which achieves competitive performance while maintaining an efficient and simplified pipeline, where queries and documents are encoded with a pair of recurrent neural network encoders and the encodings are combined with a dot-product. In this article, we extend this work with multilingual pretraining and detailed analysis of the model. Our experiments show that the proposed multilingual training significantly improves the model performance and that despite not matching a strong ASR-based conventional keyword search system for short queries and queries comprising in-vocabulary words, the proposed model outperforms the ASR-based system for long queries and queries that do not appear in the training data.",
+  "url": "https://arxiv.org/abs/2308.08027",
+  "pdf": "https://arxiv.org/pdf/2308.08027",
+  "category": "1-asrdec",
+  "file": "2023-08_End-to-End-Open-Vocabulary-Keyword-Search-With-Multilingual_2308.08027.pdf",
+  "venue_short": "IEEE/ACM TASLP 2023",
+  "pid": "P09"
+ },
+ {
+  "id": "2310.11379",
+  "version": "2310.11379v2",
+  "title": "Robust Wake-Up Word Detection by Two-stage Multi-resolution Ensembles",
+  "published": "2023-10-17",
+  "updated": "2026-09-29",
+  "authors": [
+   "Fernando López",
+   "Jordi Luque",
+   "Carlos Segura",
+   "Pablo Gómez"
+  ],
+  "categories": [
+   "cs.SD",
+   "cs.CL",
+   "eess.AS"
+  ],
+  "comment": "Accepted in IberSPEECH 2026",
+  "journal": "",
+  "abstract": "Voice-based interfaces rely on a wake-up word mechanism to initiate communication with devices. However, achieving a robust, energy-efficient, and fast detection remains a challenge. This paper addresses these real production needs by enhancing data with temporal alignments and using detection based on two phases with multi-resolution. It employs two models: a lightweight on-device model for real-time processing of the audio stream and a verification model on the server-side, which is an ensemble of heterogeneous architectures that refine detection. This scheme allows the optimization of two operating points. To protect privacy, audio features are sent to the cloud instead of raw audio. The study investigated different parametric configurations for feature extraction to select one for on-device detection and another for the verification model. Furthermore, thirteen different audio classifiers were compared in terms of performance and inference time. The proposed ensemble outperforms our stronger classifier in every noise condition.",
+  "url": "https://arxiv.org/abs/2310.11379",
+  "pdf": "https://arxiv.org/pdf/2310.11379",
+  "category": "1-asrdec",
+  "file": "2023-10_Robust-Wake-Up-Word-Detection-by-Two-stage-Multi-resolution_2310.11379.pdf",
+  "venue_short": "IberSPEECH 2026",
+  "pid": "P10"
+ },
+ {
+  "id": "2406.02649",
+  "version": "2406.02649v1",
+  "title": "Keyword-Guided Adaptation of Automatic Speech Recognition",
+  "published": "2024-06-04",
+  "updated": "2024-06-04",
+  "authors": [
+   "Aviv Shamsian",
+   "Aviv Navon",
+   "Neta Glazer",
+   "Gill Hetz",
+   "Joseph Keshet"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.LG",
+   "cs.SD"
+  ],
+  "comment": "Accepted to InterSpeech 2024",
+  "journal": "",
+  "abstract": "Automatic Speech Recognition (ASR) technology has made significant progress in recent years, providing accurate transcription across various domains. However, some challenges remain, especially in noisy environments and specialized jargon. In this paper, we propose a novel approach for improved jargon word recognition by contextual biasing Whisper-based models. We employ a keyword spotting model that leverages the Whisper encoder representation to dynamically generate prompts for guiding the decoder during the transcription process. We introduce two approaches to effectively steer the decoder towards these prompts: KG-Whisper, which is aimed at fine-tuning the Whisper decoder, and KG-Whisper-PT, which learns a prompt prefix. Our results show a significant improvement in the recognition accuracy of specified keywords and in reducing the overall word error rates. Specifically, in unseen language generalization, we demonstrate an average WER improvement of 5.1% over Whisper.",
+  "url": "https://arxiv.org/abs/2406.02649",
+  "pdf": "https://arxiv.org/pdf/2406.02649",
+  "category": "1-asrdec",
+  "file": "2024-06_Keyword-Guided-Adaptation-of-Automatic-Speech-Recognition_2406.02649.pdf",
+  "venue_short": "Interspeech 2024",
+  "pid": "P11"
+ },
+ {
+  "id": "2505.19577",
+  "version": "2505.19577v3",
+  "title": "MFA-KWS: Effective Keyword Spotting with Multi-head Frame-asynchronous Decoding",
+  "published": "2025-05-26",
+  "updated": "2025-06-30",
+  "authors": [
+   "Yu Xi",
+   "Haoyu Li",
+   "Xiaoyu Gu",
+   "Yidi Jiang",
+   "Kai Yu"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.SD"
+  ],
+  "comment": "Accepted by TASLP",
+  "journal": "",
+  "abstract": "Keyword spotting (KWS) is essential for voice-driven applications, demanding both accuracy and efficiency. Traditional ASR-based KWS methods, such as greedy and beam search, explore the entire search space without explicitly prioritizing keyword detection, often leading to suboptimal performance. In this paper, we propose an effective keyword-specific KWS framework by introducing a streaming-oriented CTC-Transducer-combined frame-asynchronous system with multi-head frame-asynchronous decoding (MFA-KWS). Specifically, MFA-KWS employs keyword-specific phone-synchronous decoding for CTC and replaces conventional RNN-T with Token-and-Duration Transducer to enhance both performance and efficiency. Furthermore, we explore various score fusion strategies, including single-frame-based and consistency-based methods. Extensive experiments demonstrate the superior performance of MFA-KWS, which achieves state-of-the-art results on both fixed keyword and arbitrary keywords datasets, such as Snips, MobvoiHotwords, and LibriKWS-20, while exhibiting strong robustness in noisy environments. Among fusion strategies, the consistency-based CDC-Last method delivers the best performance. Additionally, MFA-KWS achieves a 47% to 63% speed-up over the frame-synchronous baselines across various datasets. Extensive experimental results confirm that MFA-KWS is an effective and efficient KWS framework, making it well-suited for on-device deployment.",
+  "url": "https://arxiv.org/abs/2505.19577",
+  "pdf": "https://arxiv.org/pdf/2505.19577",
+  "category": "1-asrdec",
+  "file": "2025-05_MFA-KWS-Effective-Keyword-Spotting-with-Multi-head-Frame-asy_2505.19577.pdf",
+  "venue_short": "IEEE/ACM TASLP 2025",
+  "pid": "P12"
+ },
+ {
+  "id": "2505.24820",
+  "version": "2505.24820v1",
+  "title": "Masked Self-distilled Transducer-based Keyword Spotting with Semi-autoregressive Decoding",
+  "published": "2025-05-30",
+  "updated": "2025-05-30",
+  "authors": [
+   "Yu Xi",
+   "Xiaoyu Gu",
+   "Haoyu Li",
+   "Jun Song",
+   "Bo Zheng",
+   "Kai Yu"
+  ],
+  "categories": [
+   "cs.SD",
+   "eess.AS"
+  ],
+  "comment": "",
+  "journal": "",
+  "abstract": "RNN-T-based keyword spotting (KWS) with autoregressive decoding~(AR) has gained attention due to its streaming architecture and superior performance. However, the simplicity of the prediction network in RNN-T poses an overfitting issue, especially under challenging scenarios, resulting in degraded performance. In this paper, we propose a masked self-distillation (MSD) training strategy that avoids RNN-Ts overly relying on prediction networks to alleviate overfitting. Such training enables masked non-autoregressive (NAR) decoding, which fully masks the RNN-T predictor output during KWS decoding. In addition, we propose a semi-autoregressive (SAR) decoding approach to integrate the advantages of AR and NAR decoding. Our experiments across multiple KWS datasets demonstrate that MSD training effectively alleviates overfitting. The SAR decoding method preserves the superior performance of AR decoding while benefits from the overfitting suppression of NAR decoding, achieving excellent results.",
+  "url": "https://arxiv.org/abs/2505.24820",
+  "pdf": "https://arxiv.org/pdf/2505.24820",
+  "category": "1-asrdec",
+  "file": "2025-05_Masked-Self-distilled-Transducer-based-Keyword-Spotting-with_2505.24820.pdf",
+  "venue_short": "arXiv 预印本（2025）",
+  "pid": "P13"
+ },
+ {
+  "id": "2506.01263",
+  "version": "2506.01263v1",
+  "title": "WCTC-Biasing: Retraining-free Contextual Biasing ASR with Wildcard CTC-based Keyword Spotting and Inter-layer Biasing",
+  "published": "2025-06-02",
+  "updated": "2025-06-02",
+  "authors": [
+   "Yu Nakagome",
+   "Michael Hentschel"
+  ],
+  "categories": [
+   "cs.CL",
+   "cs.SD",
+   "eess.AS"
+  ],
+  "comment": "Accepted to Interspeech 2025",
+  "journal": "",
+  "abstract": "Despite recent advances in end-to-end speech recognition methods, the output tends to be biased to the training data's vocabulary, resulting in inaccurate recognition of proper nouns and other unknown terms. To address this issue, we propose a method to improve recognition accuracy of such rare words in CTC-based models without additional training or text-to-speech systems. Specifically, keyword spotting is performed using acoustic features of intermediate layers during inference, and a bias is applied to the subsequent layers of the acoustic model for detected keywords. For keyword detection, we adopt a wildcard CTC that is both fast and tolerant of ambiguous matches, allowing flexible handling of words that are difficult to match strictly. Since this method does not require retraining of existing models, it can be easily applied to even large-scale models. In experiments on Japanese speech recognition, the proposed method achieved a 29% improvement in the F1 score for unknown words.",
+  "url": "https://arxiv.org/abs/2506.01263",
+  "pdf": "https://arxiv.org/pdf/2506.01263",
+  "category": "1-asrdec",
+  "file": "2025-06_WCTC-Biasing-Retraining-free-Contextual-Biasing-ASR-with-Wil_2506.01263.pdf",
+  "venue_short": "Interspeech 2025",
+  "pid": "P14"
+ },
+ {
+  "id": "2605.22120",
+  "version": "2605.22120v1",
+  "title": "Effective User-defined Keyword Spotting with Dual-stage Matching, Multi-modal Enrollment, and Continual Adaptation",
+  "published": "2026-05-21",
+  "updated": "2026-05-21",
+  "authors": [
+   "Zhiqi Ai",
+   "Han Cheng",
+   "Shiyi Mu",
+   "Xinnuo Li",
+   "Yongjin Zhou",
+   "Shugong Xu"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.SD"
+  ],
+  "comment": "14 pages, 13 figures, 12 tables. Accepted by TASLP",
+  "journal": "",
+  "abstract": "User-defined keyword spotting (KWS) is crucial for personalized voice interaction, yet existing methods face several challenges: (1) insufficient discriminability among confusable words, (2) performance inconsistency across speakers with varying pronunciations, and (3) high data cost to ensure reliable wake-word performance. In this paper, we introduce DMA-KWS, an efficient and robust framework for user-defined keyword spotting. First, it adopts a dual-stage matching pipeline: CTC decoding with streaming phoneme search to locate candidate segments, followed by QbyT with a phoneme matcher for fine-grained verification, enabling it to better distinguish confusable words. Next, multi-modal enrollment fuses user-specific speech with text embeddings to further improve accuracy for registered users. Finally, a parameter-efficient continual adaptation mechanism performs lightweight updates using synthetic and real data. Extensive experiments demonstrate the superior performance of DMA-KWS. On the LibriPhrase Hard subset, it achieves 97.85% AUC and 6.13% EER, reaching state-of-the-art performance. In speaker-dependent settings, DMA-KWS consistently outperforms text-only enrollment, demonstrating significant performance gains. Moreover, the proposed parameter-efficient fine-tuning mechanism adapts DMA-KWS with only 187k updated parameters, further enhancing KWS performance while ensuring suitability for on-device deployment.",
+  "url": "https://arxiv.org/abs/2605.22120",
+  "pdf": "https://arxiv.org/pdf/2605.22120",
+  "category": "1-asrdec",
+  "file": "2026-05_Effective-User-defined-Keyword-Spotting-with-Dual-stage-Matc_2605.22120.pdf",
+  "venue_short": "IEEE/ACM TASLP 2026（accepted）",
+  "pid": "P15"
+ },
+ {
+  "id": "2606.10365",
+  "version": "2606.10365v1",
+  "title": "KFC-KWS: Keyframe Fusion with CTC for User-Defined Keyword Spotting",
+  "published": "2026-06-09",
+  "updated": "2026-06-09",
+  "authors": [
+   "Jin Li",
+   "Wenbin Jiang",
+   "Ji Hu"
+  ],
+  "categories": [
+   "cs.SD"
+  ],
+  "comment": "Accepted by Interspeech 2026",
+  "journal": "",
+  "abstract": "User-defined keyword spotting (KWS) enables personalized voice interaction by detecting user-specified keywords. A key challenge in this task is distinguishing target keywords from phonetically confusable alternatives. To address this challenge, we propose KFC-KWS, a multimodal framework that leverages connectionist temporal classification (CTC)-guided keyframe selection. Specifically, we exploit the peaky posterior distributions of CTC to identify high-confidence phoneme frames, enabling precise alignment across audio, phoneme, and text modalities. These keyframes are then fused with full-utterance representations through cross-attention to capture both local discriminative cues and global contextual information. On LibriPhrase, KFC-KWS achieves the best-balanced performance (98.73% AUC) and substantially outperforms advanced baselines on the challenging hard subset (97.65% AUC and 7.75% EER), demonstrating its effectiveness in discriminating between highly confusable keywords.",
+  "url": "https://arxiv.org/abs/2606.10365",
+  "pdf": "https://arxiv.org/pdf/2606.10365",
+  "category": "1-asrdec",
+  "file": "2026-06_KFC-KWS-Keyframe-Fusion-with-CTC-for-User-Defined-Keyword-Sp_2606.10365.pdf",
+  "venue_short": "Interspeech 2026",
+  "pid": "P16"
+ },
+ {
+  "id": "2610.13447",
+  "version": "2610.13447v2",
+  "title": "Oído: Real-Time Open-Vocabulary Speech Recognition on a $5 Microcontroller without a Neural Accelerator",
+  "published": "2026-10-09",
+  "updated": "2026-11-03",
+  "authors": [
+   "Daniel Varela Sánchez",
+   "Guillermo Martín-Coello Juárez"
+  ],
+  "categories": [
+   "cs.SD",
+   "cs.CL",
+   "eess.AS"
+  ],
+  "comment": "13 pages. v2: real-time models and engine (streaming RTF 0.54-0.72 on one core), new Section 6. Code, models and raw board measurements: https://github.com/lokutor-ai/oido",
+  "journal": "",
+  "abstract": "Speech recognition on low-cost microcontrollers is, in practice, limited to keyword spotting or a fixed list of commands. We present Oído, an inference engine and a family of models that run open-vocabulary English speech recognition entirely on an ESP32-S3 (240 MHz Xtensa LX7, 8 MB of PSRAM, 16 MB of flash, no neural accelerator) faster than real time on one core. Version 1 of this work ran a 13 M-parameter Conformer-CTC at 1.97x the duration of the audio. We measured on the board that the bound was memory traffic and per-frame cost, not arithmetic: external memory reads at 89 MB/s (PSRAM) and 32 MB/s (flash), and a streaming recognizer re-reads every weight for every chunk. Version 2 combines a model built for that memory system (80 ms frame stacking, a 64-channel front end, 12 or 16 blocks, int4 weights that mostly fit in PSRAM, fine-tuned from the version 1 model) with engine changes that overlap the weight stream with compute (an asynchronous data-cache preload), keep work buffers in SRAM and make the decoder cheap. On a physical board the streaming real-time factor falls from 1.77 to 0.54 (variant B) and 0.72 (variant A), the final text appears 259 ms (B) or 431 ms (A) after the end of speech with audio fed at real-time speed, and the host build and the firmware produce identical transcripts. Variant A reaches 7.1%/16.4% word error rate on LibriSpeech test-clean/test-other in streaming mode with 0.64 s chunks and the on-chip language model (4.6%/10.7% with full context). Code, models and the raw board measurements are released.",
+  "url": "https://arxiv.org/abs/2610.13447",
+  "pdf": "https://arxiv.org/pdf/2610.13447",
+  "category": "1-asrdec",
+  "file": "2026-10_O-do-Real-Time-Open-Vocabulary-Speech-Recognition-on-a-5-Mic_2610.13447.pdf",
+  "venue_short": "arXiv 预印本（2026）",
+  "pid": "P17"
+ },
+ {
+  "id": "2206.15400",
+  "version": "2206.15400v2",
+  "title": "Learning Audio-Text Agreement for Open-vocabulary Keyword Spotting",
+  "published": "2022-06-30",
+  "updated": "2022-07-01",
+  "authors": [
+   "Hyeon-Kyeong Shin",
+   "Hyewon Han",
+   "Doyeon Kim",
+   "Soo-Whan Chung",
+   "Hong-Goo Kang"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.AI",
+   "cs.LG"
+  ],
+  "comment": "Accepted to Interspeech 2022",
+  "journal": "",
+  "abstract": "In this paper, we propose a novel end-to-end user-defined keyword spotting method that utilizes linguistically corresponding patterns between speech and text sequences. Unlike previous approaches requiring speech keyword enrollment, our method compares input queries with an enrolled text keyword sequence. To place the audio and text representations within a common latent space, we adopt an attention-based cross-modal matching approach that is trained in an end-to-end manner with monotonic matching loss and keyword classification loss. We also utilize a de-noising loss for the acoustic embedding network to improve robustness in noisy environments. Additionally, we introduce the LibriPhrase dataset, a new short-phrase dataset based on LibriSpeech for efficiently training keyword spotting models. Our proposed method achieves competitive results on various evaluation sets compared to other single-modal and cross-modal baselines.",
+  "url": "https://arxiv.org/abs/2206.15400",
+  "pdf": "https://arxiv.org/pdf/2206.15400",
+  "category": "2-openvocab",
+  "file": "2022-06_Learning-Audio-Text-Agreement-for-Open-vocabulary-Keyword-Sp_2206.15400.pdf",
+  "pid": "P18",
+  "venue_short": "Interspeech 2022"
+ },
+ {
+  "id": "2308.16511",
+  "version": "2308.16511v1",
+  "title": "PhonMatchNet: Phoneme-Guided Zero-Shot Keyword Spotting for User-Defined Keywords",
+  "published": "2023-08-31",
+  "updated": "2023-08-31",
+  "authors": [
+   "Yong-Hyeok Lee",
+   "Namhyun Cho"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.SD",
+   "eess.SP"
+  ],
+  "comment": "",
+  "journal": "Proc. INTERSPEECH 2023, 3964-3968",
+  "abstract": "This study presents a novel zero-shot user-defined keyword spotting model that utilizes the audio-phoneme relationship of the keyword to improve performance. Unlike the previous approach that estimates at utterance level, we use both utterance and phoneme level information. Our proposed method comprises a two-stream speech encoder architecture, self-attention-based pattern extractor, and phoneme-level detection loss for high performance in various pronunciation environments. Based on experimental results, our proposed model outperforms the baseline model and achieves competitive performance compared with full-shot keyword spotting models. Our proposed model significantly improves the EER and AUC across all datasets, including familiar words, proper nouns, and indistinguishable pronunciations, with an average relative improvement of 67% and 80%, respectively. The implementation code of our proposed model is available at https://github.com/ncsoft/PhonMatchNet.",
+  "url": "https://arxiv.org/abs/2308.16511",
+  "pdf": "https://arxiv.org/pdf/2308.16511",
+  "category": "2-openvocab",
+  "file": "2023-08_PhonMatchNet-Phoneme-Guided-Zero-Shot-Keyword-Spotting-for-U_2308.16511.pdf",
+  "pid": "P19",
+  "venue_short": "arXiv 预印本"
+ },
+ {
+  "id": "2309.06096",
+  "version": "2309.06096v3",
+  "title": "iPhonMatchNet: Zero-Shot User-Defined Keyword Spotting Using Implicit Acoustic Echo Cancellation",
+  "published": "2023-09-12",
+  "updated": "2023-12-14",
+  "authors": [
+   "Yong-Hyeok Lee",
+   "Namhyun Cho"
+  ],
+  "categories": [
+   "eess.AS",
+   "eess.SP"
+  ],
+  "comment": "Accepted to ICASSP 2024",
+  "journal": "",
+  "abstract": "In response to the increasing interest in human--machine communication across various domains, this paper introduces a novel approach called iPhonMatchNet, which addresses the challenge of barge-in scenarios, wherein user speech overlaps with device playback audio, thereby creating a self-referencing problem. The proposed model leverages implicit acoustic echo cancellation (iAEC) techniques to increase the efficiency of user-defined keyword spotting models, achieving a remarkable 95% reduction in mean absolute error with a minimal increase in model size (0.13%) compared to the baseline model, PhonMatchNet. We also present an efficient model structure and demonstrate its capability to learn iAEC functionality without requiring a clean signal. The findings of our study indicate that the proposed model achieves competitive performance in real-world deployment conditions of smart devices.",
+  "url": "https://arxiv.org/abs/2309.06096",
+  "pdf": "https://arxiv.org/pdf/2309.06096",
+  "category": "2-openvocab",
+  "file": "2023-09_iPhonMatchNet-Zero-Shot-User-Defined-Keyword-Spotting-Using_2309.06096.pdf",
+  "pid": "P20",
+  "venue_short": "ICASSP 2024"
+ },
+ {
+  "id": "2309.08561",
+  "version": "2309.08561v1",
+  "title": "Open-vocabulary Keyword-spotting with Adaptive Instance Normalization",
+  "published": "2023-09-13",
+  "updated": "2023-09-13",
+  "authors": [
+   "Aviv Navon",
+   "Aviv Shamsian",
+   "Neta Glazer",
+   "Gill Hetz",
+   "Joseph Keshet"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.LG",
+   "cs.SD"
+  ],
+  "comment": "Under Review",
+  "journal": "",
+  "abstract": "Open vocabulary keyword spotting is a crucial and challenging task in automatic speech recognition (ASR) that focuses on detecting user-defined keywords within a spoken utterance. Keyword spotting methods commonly map the audio utterance and keyword into a joint embedding space to obtain some affinity score. In this work, we propose AdaKWS, a novel method for keyword spotting in which a text encoder is trained to output keyword-conditioned normalization parameters. These parameters are used to process the auditory input. We provide an extensive evaluation using challenging and diverse multi-lingual benchmarks and show significant improvements over recent keyword spotting and ASR baselines. Furthermore, we study the effectiveness of our approach on low-resource languages that were unseen during the training. The results demonstrate a substantial performance improvement compared to baseline methods.",
+  "url": "https://arxiv.org/abs/2309.08561",
+  "pdf": "https://arxiv.org/pdf/2309.08561",
+  "category": "2-openvocab",
+  "file": "2023-09_Open-vocabulary-Keyword-spotting-with-Adaptive-Instance-Norm_2309.08561.pdf",
+  "pid": "P21",
+  "venue_short": "arXiv 预印本（Under review）"
+ },
+ {
+  "id": "2311.08323",
+  "version": "2311.08323v2",
+  "title": "The taste of IPA: Towards open-vocabulary keyword spotting and forced alignment in any language",
+  "published": "2023-11-14",
+  "updated": "2024-04-01",
+  "authors": [
+   "Jian Zhu",
+   "Changbing Yang",
+   "Farhan Samir",
+   "Jahurul Islam"
+  ],
+  "categories": [
+   "cs.CL",
+   "cs.SD",
+   "eess.AS"
+  ],
+  "comment": "NAACL 2024 Main Conference",
+  "journal": "",
+  "abstract": "In this project, we demonstrate that phoneme-based models for speech processing can achieve strong crosslinguistic generalizability to unseen languages. We curated the IPAPACK, a massively multilingual speech corpora with phonemic transcriptions, encompassing more than 115 languages from diverse language families, selectively checked by linguists. Based on the IPAPACK, we propose CLAP-IPA, a multi-lingual phoneme-speech contrastive embedding model capable of open-vocabulary matching between arbitrary speech signals and phonemic sequences. The proposed model was tested on 95 unseen languages, showing strong generalizability across languages. Temporal alignments between phonemes and speech signals also emerged from contrastive training, enabling zeroshot forced alignment in unseen languages. We further introduced a neural forced aligner IPA-ALIGNER by finetuning CLAP-IPA with the Forward-Sum loss to learn better phone-to-audio alignment. Evaluation results suggest that IPA-ALIGNER can generalize to unseen languages without adaptation.",
+  "url": "https://arxiv.org/abs/2311.08323",
+  "pdf": "https://arxiv.org/pdf/2311.08323",
+  "category": "2-openvocab",
+  "file": "2023-11_The-taste-of-IPA-Towards-open-vocabulary-keyword-spotting-an_2311.08323.pdf",
+  "pid": "P22",
+  "venue_short": "NAACL 2024（Main）"
+ },
+ {
+  "id": "2312.09760",
+  "version": "2312.09760v1",
+  "title": "U2-KWS: Unified Two-pass Open-vocabulary Keyword Spotting with Keyword Bias",
+  "published": "2023-12-15",
+  "updated": "2023-12-15",
+  "authors": [
+   "Ao Zhang",
+   "Pan Zhou",
+   "Kaixun Huang",
+   "Yong Zou",
+   "Ming Liu",
+   "Lei Xie"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.SD"
+  ],
+  "comment": "Accepted by ASRU2023",
+  "journal": "",
+  "abstract": "Open-vocabulary keyword spotting (KWS), which allows users to customize keywords, has attracted increasingly more interest. However, existing methods based on acoustic models and post-processing train the acoustic model with ASR training criteria to model all phonemes, making the acoustic model under-optimized for the KWS task. To solve this problem, we propose a novel unified two-pass open-vocabulary KWS (U2-KWS) framework inspired by the two-pass ASR model U2. Specifically, we employ the CTC branch as the first stage model to detect potential keyword candidates and the decoder branch as the second stage model to validate candidates. In order to enhance any customized keywords, we redesign the U2 training procedure for U2-KWS and add keyword information by audio and text cross-attention into both branches. We perform experiments on our internal dataset and Aishell-1. The results show that U2-KWS can achieve a significant relative wake-up rate improvement of 41% compared to the traditional customized KWS systems when the false alarm rate is fixed to 0.5 times per hour.",
+  "url": "https://arxiv.org/abs/2312.09760",
+  "pdf": "https://arxiv.org/pdf/2312.09760",
+  "category": "2-openvocab",
+  "file": "2023-12_U2-KWS-Unified-Two-pass-Open-vocabulary-Keyword-Spotting-wit_2312.09760.pdf",
+  "pid": "P23",
+  "venue_short": "ASRU 2023"
+ },
+ {
+  "id": "2401.06485",
+  "version": "2401.06485v1",
+  "title": "Contrastive Learning With Audio Discrimination For Customizable Keyword Spotting In Continuous Speech",
+  "published": "2024-01-12",
+  "updated": "2024-01-12",
+  "authors": [
+   "Yu Xi",
+   "Baochen Yang",
+   "Hao Li",
+   "Jiaqi Guo",
+   "Kai Yu"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.SD"
+  ],
+  "comment": "Accepted by ICASSP2024",
+  "journal": "",
+  "abstract": "Customizable keyword spotting (KWS) in continuous speech has attracted increasing attention due to its real-world application potential. While contrastive learning (CL) has been widely used to extract keyword representations, previous CL approaches all operate on pre-segmented isolated words and employ only audio-text representations matching strategy. However, for KWS in continuous speech, co-articulation and streaming word segmentation can easily yield similar audio patterns for different texts, which may consequently trigger false alarms. To address this issue, we propose a novel CL with Audio Discrimination (CLAD) approach to learning keyword representation with both audio-text matching and audio-audio discrimination ability. Here, an InfoNCE loss considering both audio-audio and audio-text CL data pairs is employed for each sliding window during training. Evaluations on the open-source LibriPhrase dataset show that the use of sliding-window level InfoNCE loss yields comparable performance compared to previous CL approaches. Furthermore, experiments on the continuous speech dataset LibriSpeech demonstrate that, by incorporating audio discrimination, CLAD achieves significant performance gain over CL without audio discrimination. Meanwhile, compared to two-stage KWS approaches, the end-to-end KWS with CLAD achieves not only better performance, but also significant speed-up.",
+  "url": "https://arxiv.org/abs/2401.06485",
+  "pdf": "https://arxiv.org/pdf/2401.06485",
+  "category": "2-openvocab",
+  "file": "2024-01_Contrastive-Learning-With-Audio-Discrimination-For-Customiza_2401.06485.pdf",
+  "venue_short": "ICASSP 2024",
+  "pid": "P24"
+ },
+ {
+  "id": "2404.03914",
+  "version": "2404.03914v2",
+  "title": "Open vocabulary keyword spotting through transfer learning from speech synthesis",
+  "published": "2024-04-05",
+  "updated": "2024-04-18",
+  "authors": [
+   "Kesavaraj V",
+   "Anil Kumar Vuppala"
+  ],
+  "categories": [
+   "cs.HC",
+   "cs.SD",
+   "eess.AS"
+  ],
+  "comment": "",
+  "journal": "",
+  "abstract": "Identifying keywords in an open-vocabulary context is crucial for personalizing interactions with smart devices. Previous approaches to open vocabulary keyword spotting dependon a shared embedding space created by audio and text encoders. However, these approaches suffer from heterogeneous modality representations (i.e., audio-text mismatch). To address this issue, our proposed framework leverages knowledge acquired from a pre-trained text-to-speech (TTS) system. This knowledge transfer allows for the incorporation of awareness of audio projections into the text representations derived from the text encoder. The performance of the proposed approach is compared with various baseline methods across four different datasets. The robustness of our proposed model is evaluated by assessing its performance across different word lengths and in an Out-of-Vocabulary (OOV) scenario. Additionally, the effectiveness of transfer learning from the TTS system is investigated by analyzing its different intermediate representations. The experimental results indicate that, in the challenging LibriPhrase Hard dataset, the proposed approach outperformed the cross-modality correspondence detector (CMCD) method by a significant improvement of 8.22% in area under the curve (AUC) and 12.56% in equal error rate (EER).",
+  "url": "https://arxiv.org/abs/2404.03914",
+  "pdf": "https://arxiv.org/pdf/2404.03914",
+  "category": "2-openvocab",
+  "file": "2024-04_Open-vocabulary-keyword-spotting-through-transfer-learning-f_2404.03914.pdf",
+  "pid": "P25",
+  "venue_short": "arXiv 预印本"
+ },
+ {
+  "id": "2406.07310",
+  "version": "2406.07310v1",
+  "title": "MM-KWS: Multi-modal Prompts for Multilingual User-defined Keyword Spotting",
+  "published": "2024-06-11",
+  "updated": "2024-06-11",
+  "authors": [
+   "Zhiqi Ai",
+   "Zhiyong Chen",
+   "Shugong Xu"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.CL",
+   "cs.SD"
+  ],
+  "comment": "Accepted at INTERSPEECH 2024",
+  "journal": "",
+  "abstract": "In this paper, we propose MM-KWS, a novel approach to user-defined keyword spotting leveraging multi-modal enrollments of text and speech templates. Unlike previous methods that focus solely on either text or speech features, MM-KWS extracts phoneme, text, and speech embeddings from both modalities. These embeddings are then compared with the query speech embedding to detect the target keywords. To ensure the applicability of MM-KWS across diverse languages, we utilize a feature extractor incorporating several multilingual pre-trained models. Subsequently, we validate its effectiveness on Mandarin and English tasks. In addition, we have integrated advanced data augmentation tools for hard case mining to enhance MM-KWS in distinguishing confusable words. Experimental results on the LibriPhrase and WenetPhrase datasets demonstrate that MM-KWS outperforms prior methods significantly.",
+  "url": "https://arxiv.org/abs/2406.07310",
+  "pdf": "https://arxiv.org/pdf/2406.07310",
+  "category": "2-openvocab",
+  "file": "2024-06_MM-KWS-Multi-modal-Prompts-for-Multilingual-User-defined-Key_2406.07310.pdf",
+  "pid": "P26",
+  "venue_short": "Interspeech 2024"
+ },
+ {
+  "id": "2406.07923",
+  "version": "2406.07923v1",
+  "title": "CTC-aligned Audio-Text Embedding for Streaming Open-vocabulary Keyword Spotting",
+  "published": "2024-06-12",
+  "updated": "2024-06-12",
+  "authors": [
+   "Sichen Jin",
+   "Youngmoon Jung",
+   "Seungjin Lee",
+   "Jaeyoung Roh",
+   "Changwoo Han",
+   "Hoonyoung Cho"
+  ],
+  "categories": [
+   "cs.SD",
+   "cs.AI",
+   "eess.AS"
+  ],
+  "comment": "",
+  "journal": "Proceedings of Interspeech 2024",
+  "abstract": "This paper introduces a novel approach for streaming openvocabulary keyword spotting (KWS) with text-based keyword enrollment. For every input frame, the proposed method finds the optimal alignment ending at the frame using connectionist temporal classification (CTC) and aggregates the frame-level acoustic embedding (AE) to obtain higher-level (i.e., character, word, or phrase) AE that aligns with the text embedding (TE) of the target keyword text. After that, we calculate the similarity of the aggregated AE and the TE. To the best of our knowledge, this is the first attempt to dynamically align the audio and the keyword text on-the-fly to attain the joint audio-text embedding for KWS. Despite operating in a streaming fashion, our approach achieves competitive performance on the LibriPhrase dataset compared to the non-streaming methods with a mere 155K model parameters and a decoding algorithm with time complexity O(U), where U is the length of the target keyword at inference time.",
+  "url": "https://arxiv.org/abs/2406.07923",
+  "pdf": "https://arxiv.org/pdf/2406.07923",
+  "category": "2-openvocab",
+  "file": "2024-06_CTC-aligned-Audio-Text-Embedding-for-Streaming-Open-vocabula_2406.07923.pdf",
+  "pid": "P27",
+  "venue_short": "arXiv 预印本"
+ },
+ {
+  "id": "2408.03593",
+  "version": "2408.03593v1",
+  "title": "Bridging the Gap between Audio and Text using Parallel-attention for User-defined Keyword Spotting",
+  "published": "2024-08-07",
+  "updated": "2024-08-07",
+  "authors": [
+   "Youkyum Kim",
+   "Jaemin Jung",
+   "Jihwan Park",
+   "Byeong-Yeol Kim",
+   "Joon Son Chung"
+  ],
+  "categories": [
+   "eess.AS"
+  ],
+  "comment": "This work has been submitted to the IEEE for possible publication",
+  "journal": "",
+  "abstract": "This paper proposes a novel user-defined keyword spotting framework that accurately detects audio keywords based on text enrollment. Since audio data possesses additional acoustic information compared to text, there are discrepancies between these two modalities. To address this challenge, we present ParallelKWS, which utilises self- and cross-attention in a parallel architecture to effectively capture information both within and across the two modalities. We further propose a phoneme duration-based alignment loss that enforces the sequential correspondence between audio and text features. Extensive experimental results demonstrate that our proposed method achieves state-of-the-art performance on several benchmark datasets in both seen and unseen domains, without incorporating extra data beyond the dataset used in previous studies.",
+  "url": "https://arxiv.org/abs/2408.03593",
+  "pdf": "https://arxiv.org/pdf/2408.03593",
+  "category": "2-openvocab",
+  "file": "2024-08_Bridging-the-Gap-between-Audio-and-Text-using-Parallel-atten_2408.03593.pdf",
+  "pid": "P28",
+  "venue_short": "arXiv 预印本（投 IEEE）"
+ },
+ {
+  "id": "2412.18142",
+  "version": "2412.18142v1",
+  "title": "Text-Aware Adapter for Few-Shot Keyword Spotting",
+  "published": "2024-12-24",
+  "updated": "2024-12-24",
+  "authors": [
+   "Youngmoon Jung",
+   "Jinyoung Lee",
+   "Seungjin Lee",
+   "Myunghun Jung",
+   "Yong-Hyeok Lee",
+   "Hoon-Young Cho"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.AI",
+   "eess.SP"
+  ],
+  "comment": "5 pages, 3 figures, Accepted by ICASSP 2025",
+  "journal": "",
+  "abstract": "Recent advances in flexible keyword spotting (KWS) with text enrollment allow users to personalize keywords without uttering them during enrollment. However, there is still room for improvement in target keyword performance. In this work, we propose a novel few-shot transfer learning method, called text-aware adapter (TA-adapter), designed to enhance a pre-trained flexible KWS model for specific keywords with limited speech samples. To adapt the acoustic encoder, we leverage a jointly pre-trained text encoder to generate a text embedding that acts as a representative vector for the keyword. By fine-tuning only a small portion of the network while keeping the core components' weights intact, the TA-adapter proves highly efficient for few-shot KWS, enabling a seamless return to the original pre-trained model. In our experiments, the TA-adapter demonstrated significant performance improvements across 35 distinct keywords from the Google Speech Commands V2 dataset, with only a 0.14% increase in the total number of parameters.",
+  "url": "https://arxiv.org/abs/2412.18142",
+  "pdf": "https://arxiv.org/pdf/2412.18142",
+  "category": "2-openvocab",
+  "file": "2024-12_Text-Aware-Adapter-for-Few-Shot-Keyword-Spotting_2412.18142.pdf",
+  "pid": "P29",
+  "venue_short": "ICASSP 2025"
+ },
+ {
+  "id": "2505.16735",
+  "version": "2505.16735v2",
+  "title": "Adversarial Deep Metric Learning for Cross-Modal Audio-Text Alignment in Open-Vocabulary Keyword Spotting",
+  "published": "2025-05-22",
+  "updated": "2025-05-23",
+  "authors": [
+   "Youngmoon Jung",
+   "Yong-Hyeok Lee",
+   "Myunghun Jung",
+   "Jaeyoung Roh",
+   "Chang Woo Han",
+   "Hoon-Young Cho"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.AI"
+  ],
+  "comment": "5 pages, 1 figure, Accepted at Interspeech 2025",
+  "journal": "",
+  "abstract": "For text enrollment-based open-vocabulary keyword spotting (KWS), acoustic and text embeddings are typically compared at either the phoneme or utterance level. To facilitate this, we optimize acoustic and text encoders using deep metric learning (DML), enabling direct comparison of multi-modal embeddings in a shared embedding space. However, the inherent heterogeneity between audio and text modalities presents a significant challenge. To address this, we propose Modality Adversarial Learning (MAL), which reduces the domain gap in heterogeneous modality representations. Specifically, we train a modality classifier adversarially to encourage both encoders to generate modality-invariant embeddings. Additionally, we apply DML to achieve phoneme-level alignment between audio and text, and conduct extensive comparisons across various DML objectives. Experiments on the Wall Street Journal (WSJ) and LibriPhrase datasets demonstrate the effectiveness of the proposed approach.",
+  "url": "https://arxiv.org/abs/2505.16735",
+  "pdf": "https://arxiv.org/pdf/2505.16735",
+  "category": "2-openvocab",
+  "file": "2025-05_Adversarial-Deep-Metric-Learning-for-Cross-Modal-Audio-Text_2505.16735.pdf",
+  "pid": "P30",
+  "venue_short": "Interspeech 2025"
+ },
+ {
+  "id": "2601.14012",
+  "version": "2601.14012v1",
+  "title": "MATE: Matryoshka Audio-Text Embeddings for Open-Vocabulary Keyword Spotting",
+  "published": "2026-01-20",
+  "updated": "2026-01-20",
+  "authors": [
+   "Youngmoon Jung",
+   "Myunghun Jung",
+   "Joon-Young Yang",
+   "Yong-Hyeok Lee",
+   "Jaeyoung Roh",
+   "Hoon-Young Cho"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.AI"
+  ],
+  "comment": "5 pages, 1 figure, Accepted at ICASSP 2026",
+  "journal": "",
+  "abstract": "Open-vocabulary keyword spotting (KWS) with text-based enrollment has emerged as a flexible alternative to fixed-phrase triggers. Prior utterance-level matching methods, from an embedding-learning standpoint, learn embeddings at a single fixed dimensionality. We depart from this design and propose Matryoshka Audio-Text Embeddings (MATE), a dual-encoder framework that encodes multiple embedding granularities within a single vector via nested sub-embeddings (\"prefixes\"). Specifically, we introduce a PCA-guided prefix alignment: PCA-compressed versions of the full text embedding for each prefix size serve as teacher targets to align both audio and text prefixes. This alignment concentrates salient keyword cues in lower-dimensional prefixes, while higher dimensions add detail. MATE is trained with standard deep metric learning objectives for audio-text KWS, and is loss-agnostic. To our knowledge, this is the first application of matryoshka-style embeddings to KWS, achieving state-of-the-art results on WSJ and LibriPhrase without any inference overhead.",
+  "url": "https://arxiv.org/abs/2601.14012",
+  "pdf": "https://arxiv.org/pdf/2601.14012",
+  "category": "2-openvocab",
+  "file": "2026-01_MATE-Matryoshka-Audio-Text-Embeddings-for-Open-Vocabulary-Ke_2601.14012.pdf",
+  "pid": "P31",
+  "venue_short": "ICASSP 2026"
+ },
+ {
+  "id": "2602.08930",
+  "version": "2602.08930v3",
+  "title": "No Word Left Behind: Mitigating Prefix Bias in Open-Vocabulary Keyword Spotting",
+  "published": "2026-02-09",
+  "updated": "2026-02-11",
+  "authors": [
+   "Yi Liu",
+   "Chuan-Che Huang",
+   "Xiao Quan"
+  ],
+  "categories": [
+   "cs.SD"
+  ],
+  "comment": "Published in ICASSP 2026",
+  "journal": "",
+  "abstract": "Open-vocabulary keyword spotting (OV-KWS) enables personalized device control via arbitrary voice commands. Recently, researchers have explored using audio-text joint embeddings, allowing users to enroll phrases with text, and proposed techniques to disambiguate similar utterances. We find that existing OV-KWS solutions often overly bias the beginning phonemes of an enrollment, causing false triggers when negative enrollment-query-pairs share a prefix (``turn the volume up'' vs. ``turn the volume down''). We trace this to two factors: training data bias and position-biased cross-modal scoring. To address these limitations, we introduce the Partial Overlap Benchmark (POB) with two datasets, POB-Spark and POB-LibriPhrase (POB-LP), containing mismatched audio-text pairs with shared prefixes, and propose Equal-weighting Position Scoring (EPS), a lightweight decision layer. Using EPS alone reduces EER on POB-Spark from 64.4\\% to 29.3\\% and improves POB-LP accuracy from 87.6\\% to 96.8\\%, while maintaining performance on LibriPhrase and Google Speech Commands (GSC). With POB data added in training, our work achieves the best POB benchmark results while incurring the least amount of degradation on prior metrics among baselines. This degradation is most pronounced in GSC, which contains only one-word commands. We surface mitigating this trade-off as future work.",
+  "url": "https://arxiv.org/abs/2602.08930",
+  "pdf": "https://arxiv.org/pdf/2602.08930",
+  "category": "2-openvocab",
+  "file": "2026-02_No-Word-Left-Behind-Mitigating-Prefix-Bias-in-Open-Vocabular_2602.08930.pdf",
+  "pid": "P32",
+  "venue_short": "ICASSP 2026"
+ },
+ {
+  "id": "2603.18023",
+  "version": "2603.18023v1",
+  "title": "PCOV-KWS: Multi-task Learning for Personalized Customizable Open Vocabulary Keyword Spotting",
+  "published": "2026-03-05",
+  "updated": "2026-03-05",
+  "authors": [
+   "Jianan Pan",
+   "Kejie Huang"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.AI",
+   "cs.CL",
+   "cs.SD"
+  ],
+  "comment": "",
+  "journal": "",
+  "abstract": "As advancements in technologies like Internet of Things (IoT), Automatic Speech Recognition (ASR), Speaker Verification (SV), and Text-to-Speech (TTS) lead to increased usage of intelligent voice assistants, the demand for privacy and personalization has escalated. In this paper, we introduce a multi-task learning framework for personalized, customizable open-vocabulary Keyword Spotting (PCOV-KWS). This framework employs a lightweight network to simultaneously perform Keyword Spotting (KWS) and SV to address personalized KWS requirements. We have integrated a training criterion distinct from softmax-based loss, transforming multi-class classification into multiple binary classifications, which eliminates inter-category competition, while an optimization strategy for multi-task loss weighting is employed during training. We evaluated our PCOV-KWS system in multiple datasets, demonstrating that it outperforms the baselines in evaluation results, while also requiring fewer parameters and lower computational resources.",
+  "url": "https://arxiv.org/abs/2603.18023",
+  "pdf": "https://arxiv.org/pdf/2603.18023",
+  "category": "2-openvocab",
+  "file": "2026-03_PCOV-KWS-Multi-task-Learning-for-Personalized-Customizable-O_2603.18023.pdf",
+  "pid": "P33",
+  "venue_short": "arXiv 预印本"
+ },
+ {
+  "id": "2606.11279",
+  "version": "2606.11279v1",
+  "title": "Massive Open-Vocabulary Keyword Spotting",
+  "published": "2026-06-09",
+  "updated": "2026-06-09",
+  "authors": [
+   "Leonor Barreiros",
+   "Raul Monteiro",
+   "Afonso Mendes",
+   "Gonçalo M. Correia"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.CL",
+   "cs.LG",
+   "cs.SD"
+  ],
+  "comment": "Accepted to Interspeech 2026",
+  "journal": "",
+  "abstract": "Automatic speech recognition systems have been shown to under-perform when it comes to transcribing words rarely seen in the training data, namely specialized terminology. Open-vocabulary keyword spotting, combined with contextual biasing, has been shown to mitigate this issue. However, existing systems can only handle glossaries of a few hundred terms without becoming an infeasible bottleneck. We propose a system that stores features with a memory footprint up to 128 times smaller than a comparable baseline and allows users to process massive databases while remaining open-vocabulary. Without fine-tuning the speech recognition model, our system achieves a comparable entity recall as uncompressed solutions, even in languages not seen during training.",
+  "url": "https://arxiv.org/abs/2606.11279",
+  "pdf": "https://arxiv.org/pdf/2606.11279",
+  "category": "2-openvocab",
+  "file": "2026-06_Massive-Open-Vocabulary-Keyword-Spotting_2606.11279.pdf",
+  "pid": "P34",
+  "venue_short": "Interspeech 2026"
+ },
+ {
+  "id": "2608.28640",
+  "version": "2608.28640v1",
+  "title": "PromptKWS: A Novel Prompt-Guided Open-Vocabulary Keyword Spotting Framework",
+  "published": "2026-08-11",
+  "updated": "2026-08-11",
+  "authors": [
+   "Gaopeng Xu",
+   "Chengfei Li",
+   "Xianliang Wang",
+   "Lin Zhu",
+   "Juan Wei",
+   "Wenpeng Li",
+   "Jianwei Niu",
+   "Jie Gao"
+  ],
+  "categories": [
+   "cs.CL",
+   "cs.AI"
+  ],
+  "comment": "",
+  "journal": "",
+  "abstract": "In this paper, we present PromptKWS, a novel Prompt-guided keyword spotting (KWS) framework to improve the accuracy of open vocabulary KWS systems. In specific terms, we introduce the Prompt Phrases Prediction Network (PPN), an encoder-decoder architecture designed to effectively extract keyword prompts embeddings. we employ the PPN encoder to encode the keyword prompts and infuse the prompt embedding into the Prompt-guided KWS encoder by utilizing a Prompt-acoustic Multi-head Cross-attention (MHCA). Experiments show that PromptKWS improves the wakeup rate by over 10% compared to baseline system. Notably, another strength of PromptKWS is its ability to effectively leverage keyword prompts for adapting to complex real-world environments involving noise and pronunciation variations. In comparison to purely acoustic models, which often struggle in such situations, PromptKWS demonstrates remarkable performance, with an average accuracy improvement of over 15% in test sets.",
+  "url": "https://arxiv.org/abs/2608.28640",
+  "pdf": "https://arxiv.org/pdf/2608.28640",
+  "category": "2-openvocab",
+  "file": "2026-08_PromptKWS-A-Novel-Prompt-Guided-Open-Vocabulary-Keyword-Spot_2608.28640.pdf",
+  "pid": "P35",
+  "venue_short": "arXiv 预印本"
+ },
+ {
+  "id": "2609.31869",
+  "version": "2609.31869v1",
+  "title": "CORD-KWS: Calibrated, Order-Aware Detection for Open-Vocabulary Keyword Spotting",
+  "published": "2026-09-25",
+  "updated": "2026-09-25",
+  "authors": [
+   "Ramesh Gundluru",
+   "Adarsh Arigala",
+   "Sri Rama Murty Kodukula"
+  ],
+  "categories": [
+   "cs.SD",
+   "eess.AS"
+  ],
+  "comment": "5 pages, 2 figures",
+  "journal": "",
+  "abstract": "Open-vocabulary keyword spotting (KWS) must detect arbitrary keywords without retraining. Cross-attention-based models achieve state-of-the-art performance but require pairwise interaction between the audio and each keyword, recomputing the fused representation for every audio--keyword pair. Embedding-based models avoid this computational cost through independent encoding and similarity scoring, yet remain inferior on challenging benchmarks such as LibriPhrase-hard. We show that this gap is primarily a training issue rather than a limitation of model capacity. While contrastive learning encourages correct keywords to rank above negatives, it does not explicitly calibrate absolute similarity scores, which are critical for applying a fixed threshold across keyword detection. We propose Calibrated, Order-aware Detection KWS (CORD-KWS), a training framework that introduces two complementary objectives while retaining the same encoders, cosine scoring, and O(1) keyword enrollment: a calibrated detection head that supervises absolute scores, and a frame-level CTC objective that preserves phonetic order information. CORD-KWS achieves EERs of 0.43% and 9.64% on LibriPhrase-easy and LibriPhrase-hard, respectively, outperforming existing embedding- and cross-attention-based models.",
+  "url": "https://arxiv.org/abs/2609.31869",
+  "pdf": "https://arxiv.org/pdf/2609.31869",
+  "category": "2-openvocab",
+  "file": "2026-09_CORD-KWS-Calibrated-Order-Aware-Detection-for-Open-Vocabular_2609.31869.pdf",
+  "pid": "P36",
+  "venue_short": "arXiv 预印本"
+ },
+ {
+  "id": "2104.01454",
+  "version": "2104.01454v4",
+  "title": "Few-Shot Keyword Spotting in Any Language",
+  "published": "2021-04-03",
+  "updated": "2021-09-09",
+  "authors": [
+   "Mark Mazumder",
+   "Colby Banbury",
+   "Josh Meyer",
+   "Pete Warden",
+   "Vijay Janapa Reddi"
+  ],
+  "categories": [
+   "cs.CL",
+   "eess.AS"
+  ],
+  "comment": "",
+  "journal": "Proc. Interspeech 2021",
+  "abstract": "We introduce a few-shot transfer learning method for keyword spotting in any language. Leveraging open speech corpora in nine languages, we automate the extraction of a large multilingual keyword bank and use it to train an embedding model. With just five training examples, we fine-tune the embedding model for keyword spotting and achieve an average F1 score of 0.75 on keyword classification for 180 new keywords unseen by the embedding model in these nine languages. This embedding model also generalizes to new languages. We achieve an average F1 score of 0.65 on 5-shot models for 260 keywords sampled across 13 new languages unseen by the embedding model. We investigate streaming accuracy for our 5-shot models in two contexts: keyword spotting and keyword search. Across 440 keywords in 22 languages, we achieve an average streaming keyword spotting accuracy of 87.4% with a false acceptance rate of 4.3%, and observe promising initial results on keyword search.",
+  "url": "https://arxiv.org/abs/2104.01454",
+  "pdf": "https://arxiv.org/pdf/2104.01454",
+  "category": "3-fewshot",
+  "file": "2021-04_Few-Shot-Keyword-Spotting-in-Any-Language_2104.01454.pdf",
+  "pid": "P37",
+  "venue_short": "Interspeech 2021"
+ },
+ {
+  "id": "2206.13231",
+  "version": "2206.13231v1",
+  "title": "QbyE-MLPMixer: Query-by-Example Open-Vocabulary Keyword Spotting using MLPMixer",
+  "published": "2022-06-23",
+  "updated": "2022-06-23",
+  "authors": [
+   "Jinmiao Huang",
+   "Waseem Gharbieh",
+   "Qianhui Wan",
+   "Han Suk Shim",
+   "Chul Lee"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.CL",
+   "cs.LG"
+  ],
+  "comment": "Accepted to INTERSPEECH 2022",
+  "journal": "",
+  "abstract": "Current keyword spotting systems are typically trained with a large amount of pre-defined keywords. Recognizing keywords in an open-vocabulary setting is essential for personalizing smart device interaction. Towards this goal, we propose a pure MLP-based neural network that is based on MLPMixer - an MLP model architecture that effectively replaces the attention mechanism in Vision Transformers. We investigate different ways of adapting the MLPMixer architecture to the QbyE open-vocabulary keyword spotting task. Comparisons with the state-of-the-art RNN and CNN models show that our method achieves better performance in challenging situations (10dB and 6dB environments) on both the publicly available Hey-Snips dataset and a larger scale internal dataset with 400 speakers. Our proposed model also has a smaller number of parameters and MACs compared to the baseline models.",
+  "url": "https://arxiv.org/abs/2206.13231",
+  "pdf": "https://arxiv.org/pdf/2206.13231",
+  "category": "3-fewshot",
+  "file": "2022-06_QbyE-MLPMixer-Query-by-Example-Open-Vocabulary-Keyword-Spott_2206.13231.pdf",
+  "pid": "P38",
+  "venue_short": "Interspeech 2022"
+ },
+ {
+  "id": "2206.13691",
+  "version": "2206.13691v1",
+  "title": "Dummy Prototypical Networks for Few-Shot Open-Set Keyword Spotting",
+  "published": "2022-06-28",
+  "updated": "2022-06-28",
+  "authors": [
+   "Byeonggeun Kim",
+   "Seunghan Yang",
+   "Inseop Chung",
+   "Simyung Chang"
+  ],
+  "categories": [
+   "cs.SD",
+   "cs.LG",
+   "eess.AS"
+  ],
+  "comment": "Proceedings of INTERSPEECH 2022",
+  "journal": "",
+  "abstract": "Keyword spotting is the task of detecting a keyword in streaming audio. Conventional keyword spotting targets predefined keywords classification, but there is growing attention in few-shot (query-by-example) keyword spotting, e.g., N-way classification given M-shot support samples. Moreover, in real-world scenarios, there can be utterances from unexpected categories (open-set) which need to be rejected rather than classified as one of the N classes. Combining the two needs, we tackle few-shot open-set keyword spotting with a new benchmark setting, named splitGSC. We propose episode-known dummy prototypes based on metric learning to detect an open-set better and introduce a simple and powerful approach, Dummy Prototypical Networks (D-ProtoNets). Our D-ProtoNets shows clear margins compared to recent few-shot open-set recognition (FSOSR) approaches in the suggested splitGSC. We also verify our method on a standard benchmark, miniImageNet, and D-ProtoNets shows the state-of-the-art open-set detection rate in FSOSR.",
+  "url": "https://arxiv.org/abs/2206.13691",
+  "pdf": "https://arxiv.org/pdf/2206.13691",
+  "category": "3-fewshot",
+  "file": "2022-06_Dummy-Prototypical-Networks-for-Few-Shot-Open-Set-Keyword-Sp_2206.13691.pdf",
+  "pid": "P39",
+  "venue_short": "Interspeech 2022"
+ },
+ {
+  "id": "2207.01267",
+  "version": "2207.01267v1",
+  "title": "CaTT-KWS: A Multi-stage Customized Keyword Spotting Framework based on Cascaded Transducer-Transformer",
+  "published": "2022-07-04",
+  "updated": "2022-07-04",
+  "authors": [
+   "Zhanheng Yang",
+   "Sining Sun",
+   "Jin Li",
+   "Xiaoming Zhang",
+   "Xiong Wang",
+   "Long Ma",
+   "Lei Xie"
+  ],
+  "categories": [
+   "cs.SD",
+   "eess.AS"
+  ],
+  "comment": "Accepted by Interspeech 2022",
+  "journal": "",
+  "abstract": "Customized keyword spotting (KWS) has great potential to be deployed on edge devices to achieve hands-free user experience. However, in real applications, false alarm (FA) would be a serious problem for spotting dozens or even hundreds of keywords, which drastically affects user experience. To solve this problem, in this paper, we leverage the recent advances in transducer and transformer based acoustic models and propose a new multi-stage customized KWS framework named Cascaded Transducer-Transformer KWS (CaTT-KWS), which includes a transducer based keyword detector, a frame-level phone predictor based force alignment module and a transformer based decoder. Specifically, the streaming transducer module is used to spot keyword candidates in audio stream. Then force alignment is implemented using the phone posteriors predicted by the phone predictor to finish the first stage keyword verification and refine the time boundaries of keyword. Finally, the transformer decoder further verifies the triggered keyword. Our proposed CaTT-KWS framework reduces FA rate effectively without obviously hurting keyword recognition accuracy. Specifically, we can get impressively 0.13 FA per hour on a challenging dataset, with over 90% relative reduction on FA comparing to the transducer based detection model, while keyword recognition accuracy only drops less than 2%.",
+  "url": "https://arxiv.org/abs/2207.01267",
+  "pdf": "https://arxiv.org/pdf/2207.01267",
+  "category": "3-fewshot",
+  "file": "2022-07_CaTT-KWS-A-Multi-stage-Customized-Keyword-Spotting-Framework_2207.01267.pdf",
+  "pid": "P40",
+  "venue_short": "Interspeech 2022"
+ },
+ {
+  "id": "2210.02732",
+  "version": "2210.02732v2",
+  "title": "Fully Unsupervised Training of Few-shot Keyword Spotting",
+  "published": "2022-10-06",
+  "updated": "2022-10-07",
+  "authors": [
+   "Dongjune Lee",
+   "Minchan Kim",
+   "Sung Hwan Mun",
+   "Min Hyun Han",
+   "Nam Soo Kim"
+  ],
+  "categories": [
+   "eess.AS"
+  ],
+  "comment": "Accepted by IEEE SLT 2022",
+  "journal": "",
+  "abstract": "For training a few-shot keyword spotting (FS-KWS) model, a large labeled dataset containing massive target keywords has known to be essential to generalize to arbitrary target keywords with only a few enrollment samples. To alleviate the expensive data collection with labeling, in this paper, we propose a novel FS-KWS system trained only on synthetic data. The proposed system is based on metric learning enabling target keywords to be detected using distance metrics. Exploiting the speech synthesis model that generates speech with pseudo phonemes instead of texts, we easily obtain a large collection of multi-view samples with the same semantics. These samples are sufficient for training, considering metric learning does not intrinsically necessitate labeled data. All of the components in our framework do not require any supervision, making our method unsupervised. Experimental results on real datasets show our proposed method is competitive even without any labeled and real datasets.",
+  "url": "https://arxiv.org/abs/2210.02732",
+  "pdf": "https://arxiv.org/pdf/2210.02732",
+  "category": "3-fewshot",
+  "file": "2022-10_Fully-Unsupervised-Training-of-Few-shot-Keyword-Spotting_2210.02732.pdf",
+  "pid": "P41",
+  "venue_short": "IEEE SLT 2022"
+ },
+ {
+  "id": "2211.00439",
+  "version": "2211.00439v1",
+  "title": "Metric Learning for User-defined Keyword Spotting",
+  "published": "2022-11-01",
+  "updated": "2022-11-01",
+  "authors": [
+   "Jaemin Jung",
+   "Youkyum Kim",
+   "Jihwan Park",
+   "Youshin Lim",
+   "Byeong-Yeol Kim",
+   "Youngjoon Jang",
+   "Joon Son Chung"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.SD"
+  ],
+  "comment": "",
+  "journal": "",
+  "abstract": "The goal of this work is to detect new spoken terms defined by users. While most previous works address Keyword Spotting (KWS) as a closed-set classification problem, this limits their transferability to unseen terms. The ability to define custom keywords has advantages in terms of user experience. In this paper, we propose a metric learning-based training strategy for user-defined keyword spotting. In particular, we make the following contributions: (1) we construct a large-scale keyword dataset with an existing speech corpus and propose a filtering method to remove data that degrade model training; (2) we propose a metric learning-based two-stage training strategy, and demonstrate that the proposed method improves the performance on the user-defined keyword spotting task by enriching their representations; (3) to facilitate the fair comparison in the user-defined KWS field, we propose unified evaluation protocol and metrics. Our proposed system does not require an incremental training on the user-defined keywords, and outperforms previous works by a significant margin on the Google Speech Commands dataset using the proposed as well as the existing metrics.",
+  "url": "https://arxiv.org/abs/2211.00439",
+  "pdf": "https://arxiv.org/pdf/2211.00439",
+  "category": "3-fewshot",
+  "file": "2022-11_Metric-Learning-for-User-defined-Keyword-Spotting_2211.00439.pdf",
+  "pid": "P42",
+  "venue_short": "arXiv 预印本"
+ },
+ {
+  "id": "2304.09585",
+  "version": "2304.09585v1",
+  "title": "Multilingual Query-by-Example Keyword Spotting with Metric Learning and Phoneme-to-Embedding Mapping",
+  "published": "2023-04-19",
+  "updated": "2023-04-19",
+  "authors": [
+   "Paul M. Reuter",
+   "Christian Rollwage",
+   "Bernd T. Meyer"
+  ],
+  "categories": [
+   "eess.AS"
+  ],
+  "comment": "Accepted to ICASSP 2023",
+  "journal": "",
+  "abstract": "In this paper, we propose a multilingual query-by-example keyword spotting (KWS) system based on a residual neural network. The model is trained as a classifier on a multilingual keyword dataset extracted from Common Voice sentences and fine-tuned using circle loss. We demonstrate the generalization ability of the model to new languages and report a mean reduction in EER of 59.2 % for previously seen and 47.9 % for unseen languages compared to a competitive baseline. We show that the word embeddings learned by the KWS model can be accurately predicted from the phoneme sequences using a simple LSTM model. Our system achieves a promising accuracy for streaming keyword spotting and keyword search on Common Voice audio using just 5 examples per keyword. Experiments on the Hey-Snips dataset show a good performance with a false negative rate of 5.4 % at only 0.1 false alarms per hour.",
+  "url": "https://arxiv.org/abs/2304.09585",
+  "pdf": "https://arxiv.org/pdf/2304.09585",
+  "category": "3-fewshot",
+  "file": "2023-04_Multilingual-Query-by-Example-Keyword-Spotting-with-Metric-L_2304.09585.pdf",
+  "pid": "P43",
+  "venue_short": "ICASSP 2023"
+ },
+ {
+  "id": "2305.10816",
+  "version": "2305.10816v3",
+  "title": "TACos: Learning Temporally Structured Embeddings for Few-Shot Keyword Spotting with Dynamic Time Warping",
+  "published": "2023-05-18",
+  "updated": "2023-12-14",
+  "authors": [
+   "Kevin Wilkinghoff",
+   "Alessia Cornaggia-Urrigshardt"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.SD"
+  ],
+  "comment": "Accepted for presentation at IEEE ICASSP 2024",
+  "journal": "",
+  "abstract": "To segment a signal into blocks to be analyzed, few-shot keyword spotting (KWS) systems often utilize a sliding window of fixed size. Because of the varying lengths of different keywords or their spoken instances, choosing the right window size is a problem: A window should be long enough to contain all necessary information needed to recognize a keyword but a longer window may contain irrelevant information such as multiple words or noise and thus makes it difficult to reliably detect on- and offsets of keywords. We propose TACos, a novel angular margin loss for deriving two-dimensional embeddings that retain temporal properties of the underlying speech signal. In experiments conducted on KWS-DailyTalk, a few-shot KWS dataset presented in this work, using these embeddings as templates for dynamic time warping is shown to outperform using other representations or a sliding window and that using time-reversed segments of the keywords during training improves the performance.",
+  "url": "https://arxiv.org/abs/2305.10816",
+  "pdf": "https://arxiv.org/pdf/2305.10816",
+  "category": "3-fewshot",
+  "file": "2023-05_TACos-Learning-Temporally-Structured-Embeddings-for-Few-Shot_2305.10816.pdf",
+  "pid": "P44",
+  "venue_short": "ICASSP 2024"
+ },
+ {
+  "id": "2306.02161",
+  "version": "2306.02161v1",
+  "title": "Few-Shot Open-Set Learning for On-Device Customization of KeyWord Spotting Systems",
+  "published": "2023-06-03",
+  "updated": "2023-06-03",
+  "authors": [
+   "Manuele Rusci",
+   "Tinne Tuytelaars"
+  ],
+  "categories": [
+   "cs.LG"
+  ],
+  "comment": "Accepted at INTERSPEECH 2023",
+  "journal": "",
+  "abstract": "A personalized KeyWord Spotting (KWS) pipeline typically requires the training of a Deep Learning model on a large set of user-defined speech utterances, preventing fast customization directly applied on-device. To fill this gap, this paper investigates few-shot learning methods for open-set KWS classification by combining a deep feature encoder with a prototype-based classifier. With user-defined keywords from 10 classes of the Google Speech Command dataset, our study reports an accuracy of up to 76% in a 10-shot scenario while the false acceptance rate of unknown data is kept to 5%. In the analyzed settings, the usage of the triplet loss to train an encoder with normalized output features performs better than the prototypical networks jointly trained with a generator of dummy unknown-class prototypes. This design is also more effective than encoders trained on a classification problem and features fewer parameters than other iso-accuracy approaches.",
+  "url": "https://arxiv.org/abs/2306.02161",
+  "pdf": "https://arxiv.org/pdf/2306.02161",
+  "category": "3-fewshot",
+  "file": "2023-06_Few-Shot-Open-Set-Learning-for-On-Device-Customization-of-Ke_2306.02161.pdf",
+  "pid": "P45",
+  "venue_short": "Interspeech 2023"
+ },
+ {
+  "id": "2309.00647",
+  "version": "2309.00647v1",
+  "title": "Improving Small Footprint Few-shot Keyword Spotting with Supervision on Auxiliary Data",
+  "published": "2023-08-31",
+  "updated": "2023-08-31",
+  "authors": [
+   "Seunghan Yang",
+   "Byeonggeun Kim",
+   "Kyuhong Shim",
+   "Simyung Chang"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.LG",
+   "cs.SD"
+  ],
+  "comment": "Interspeech 2023",
+  "journal": "",
+  "abstract": "Few-shot keyword spotting (FS-KWS) models usually require large-scale annotated datasets to generalize to unseen target keywords. However, existing KWS datasets are limited in scale and gathering keyword-like labeled data is costly undertaking. To mitigate this issue, we propose a framework that uses easily collectible, unlabeled reading speech data as an auxiliary source. Self-supervised learning has been widely adopted for learning representations from unlabeled data; however, it is known to be suitable for large models with enough capacity and is not practical for training a small footprint FS-KWS model. Instead, we automatically annotate and filter the data to construct a keyword-like dataset, LibriWord, enabling supervision on auxiliary data. We then adopt multi-task learning that helps the model to enhance the representation power from out-of-domain auxiliary data. Our method notably improves the performance over competitive methods in the FS-KWS benchmark.",
+  "url": "https://arxiv.org/abs/2309.00647",
+  "pdf": "https://arxiv.org/pdf/2309.00647",
+  "category": "3-fewshot",
+  "file": "2023-08_Improving-Small-Footprint-Few-shot-Keyword-Spotting-with-Sup_2309.00647.pdf",
+  "pid": "P46",
+  "venue_short": "Interspeech 2023"
+ },
+ {
+  "id": "2404.14903",
+  "version": "2404.14903v2",
+  "title": "Multi-Sample Dynamic Time Warping for Few-Shot Keyword Spotting",
+  "published": "2024-04-23",
+  "updated": "2024-06-05",
+  "authors": [
+   "Kevin Wilkinghoff",
+   "Alessia Cornaggia-Urrigshardt"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.IR",
+   "cs.SD"
+  ],
+  "comment": "Accepted for presentation at EUSIPCO 2024",
+  "journal": "",
+  "abstract": "In multi-sample keyword spotting, each keyword class is represented by multiple spoken instances, called samples. A naïve approach to detect keywords in a target sequence consists of querying all samples of all classes using sub-sequence dynamic time warping. However, the resulting processing time increases linearly with respect to the number of samples belonging to each class. Alternatively, only a single Fréchet mean can be queried for each class, resulting in reduced processing time but usually also in worse detection performance as the variability of the query samples is not captured sufficiently well. In this work, multi-sample dynamic time warping is proposed to compute class-specific cost-tensors that include the variability of all query samples. To significantly reduce the computational complexity during inference, these cost tensors are converted to cost matrices before applying dynamic time warping. In experimental evaluations for few-shot keyword spotting, it is shown that this method yields a very similar performance as using all individual query samples as templates while having a runtime that is only slightly slower than when using Fréchet means.",
+  "url": "https://arxiv.org/abs/2404.14903",
+  "pdf": "https://arxiv.org/pdf/2404.14903",
+  "category": "3-fewshot",
+  "file": "2024-04_Multi-Sample-Dynamic-Time-Warping-for-Few-Shot-Keyword-Spott_2404.14903.pdf",
+  "pid": "P47",
+  "venue_short": "EUSIPCO 2024"
+ },
+ {
+  "id": "2410.04091",
+  "version": "2410.04091v1",
+  "title": "Cross-Lingual Query-by-Example Spoken Term Detection: A Transformer-Based Approach",
+  "published": "2024-10-05",
+  "updated": "2024-10-05",
+  "authors": [
+   "Allahdadi Fatemeh",
+   "Mahdian Toroghi Rahil",
+   "Zareian Hassan"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.SD",
+   "eess.AS"
+  ],
+  "comment": "",
+  "journal": "",
+  "abstract": "Query-by-example spoken term detection (QbE-STD) is typically constrained by transcribed data scarcity and language specificity. This paper introduces a novel, language-agnostic QbE-STD model leveraging image processing techniques and transformer architecture. By employing a pre-trained XLSR-53 network for feature extraction and a Hough transform for detection, our model effectively searches for user-defined spoken terms within any audio file. Experimental results across four languages demonstrate significant performance gains (19-54%) over a CNN-based baseline. While processing time is improved compared to DTW, accuracy remains inferior. Notably, our model offers the advantage of accurately counting query term repetitions within the target audio.",
+  "url": "https://arxiv.org/abs/2410.04091",
+  "pdf": "https://arxiv.org/pdf/2410.04091",
+  "category": "3-fewshot",
+  "file": "2024-10_Cross-Lingual-Query-by-Example-Spoken-Term-Detection-A-Trans_2410.04091.pdf",
+  "pid": "P48",
+  "venue_short": "arXiv 预印本"
+ },
+ {
+  "id": "2410.16647",
+  "version": "2410.16647v1",
+  "title": "GE2E-KWS: Generalized End-to-End Training and Evaluation for Zero-shot Keyword Spotting",
+  "published": "2024-10-22",
+  "updated": "2024-10-22",
+  "authors": [
+   "Pai Zhu",
+   "Jacob W. Bartel",
+   "Dhruuv Agarwal",
+   "Kurt Partridge",
+   "Hyun Jin Park",
+   "Quan Wang"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.AI",
+   "cs.LG"
+  ],
+  "comment": "8 pages, 6 figures, 2 tables The paper is accepted in IEEE Spoken Language Technology (SLT) 2024",
+  "journal": "2024 IEEE Spoken Language Technology Workshop (SLT)",
+  "abstract": "We propose GE2E-KWS -- a generalized end-to-end training and evaluation framework for customized keyword spotting. Specifically, enrollment utterances are separated and grouped by keywords from the training batch and their embedding centroids are compared to all other test utterance embeddings to compute the loss. This simulates runtime enrollment and verification stages, and improves convergence stability and training speed by optimizing matrix operations compared to SOTA triplet loss approaches. To benchmark different models reliably, we propose an evaluation process that mimics the production environment and compute metrics that directly measure keyword matching accuracy. Trained with GE2E loss, our 419KB quantized conformer model beats a 7.5GB ASR encoder by 23.6% relative AUC, and beats a same size triplet loss model by 60.7% AUC. Our KWS models are natively streamable with low memory footprints, and designed to continuously run on-device with no retraining needed for new keywords (zero-shot).",
+  "url": "https://arxiv.org/abs/2410.16647",
+  "pdf": "https://arxiv.org/pdf/2410.16647",
+  "category": "3-fewshot",
+  "file": "2024-10_GE2E-KWS-Generalized-End-to-End-Training-and-Evaluation-for_2410.16647.pdf",
+  "pid": "P49",
+  "venue_short": "IEEE SLT 2024"
+ },
+ {
+  "id": "2412.20805",
+  "version": "2412.20805v1",
+  "title": "Phoneme-Level Contrastive Learning for User-Defined Keyword Spotting with Flexible Enrollment",
+  "published": "2024-12-30",
+  "updated": "2024-12-30",
+  "authors": [
+   "Li Kewei",
+   "Zhou Hengshun",
+   "Shen Kai",
+   "Dai Yusheng",
+   "Du Jun"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.SD"
+  ],
+  "comment": "",
+  "journal": "",
+  "abstract": "User-defined keyword spotting (KWS) enhances the user experience by allowing individuals to customize keywords. However, in open-vocabulary scenarios, most existing methods commonly suffer from high false alarm rates with confusable words and are limited to either audio-only or text-only enrollment. Therefore, in this paper, we first explore the model's robustness against confusable words. Specifically, we propose Phoneme-Level Contrastive Learning (PLCL), which refines and aligns query and source feature representations at the phoneme level. This method enhances the model's disambiguation capability through fine-grained positive and negative comparisons for more accurate alignment, and it is generalizable to jointly optimize both audio-text and audio-audio matching, adapting to various enrollment modes. Furthermore, we maintain a context-agnostic phoneme memory bank to construct confusable negatives for data augmentation. Based on this, a third-category discriminator is specifically designed to distinguish hard negatives. Overall, we develop a robust and flexible KWS system, supporting different modality enrollment methods within a unified framework. Verified on the LibriPhrase dataset, the proposed approach achieves state-of-the-art performance.",
+  "url": "https://arxiv.org/abs/2412.20805",
+  "pdf": "https://arxiv.org/pdf/2412.20805",
+  "category": "3-fewshot",
+  "file": "2024-12_Phoneme-Level-Contrastive-Learning-for-User-Defined-Keyword_2412.20805.pdf",
+  "pid": "P50",
+  "venue_short": "arXiv 预印本"
+ },
+ {
+  "id": "2506.17686",
+  "version": "2506.17686v2",
+  "title": "Enhancing Few-shot Keyword Spotting Performance through Pre-Trained Self-supervised Speech Models",
+  "published": "2025-06-21",
+  "updated": "2025-10-08",
+  "authors": [
+   "Alican Gok",
+   "Oguzhan Buyuksolak",
+   "Osman Erman Okman",
+   "Murat Saraclar"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.CL",
+   "cs.SD"
+  ],
+  "comment": "Submitted to IEEE Signal Processing Letters, 5 pages, 3 figures",
+  "journal": "",
+  "abstract": "Keyword Spotting plays a critical role in enabling hands-free interaction for battery-powered edge devices. Few-Shot Keyword Spotting (FS-KWS) addresses the scalability and adaptability challenges of traditional systems by enabling recognition of custom keywords with only a few examples. However, existing FS-KWS systems achieve subpar accuracy at desirable false acceptance rates, particularly in resource-constrained edge environments. To address these issues, we propose a training scheme that leverages self-supervised learning models for robust feature extraction, dimensionality reduction, and knowledge distillation. The teacher model, based on Wav2Vec 2.0 is trained using Sub-center ArcFace loss, which enhances inter-class separability and intra-class compactness. To enable efficient deployment on edge devices, we introduce attention-based dimensionality reduction and train a standard lightweight ResNet15 student model. We evaluate the proposed approach on the English portion of the Multilingual Spoken Words Corpus (MSWC) and the Google Speech Commands (GSC) datasets. Notably, the proposed training method improves the 10-shot classification accuracy from 33.4% to 74.1% on 11 classes at 1% false alarm accuracy on the GSC dataset, thus making it significantly better-suited for a real use case scenario.",
+  "url": "https://arxiv.org/abs/2506.17686",
+  "pdf": "https://arxiv.org/pdf/2506.17686",
+  "category": "3-fewshot",
+  "file": "2025-06_Enhancing-Few-shot-Keyword-Spotting-Performance-through-Pre_2506.17686.pdf",
+  "pid": "P51",
+  "venue_short": "arXiv 预印本（投 IEEE SPL）"
+ },
+ {
+  "id": "2406.10304",
+  "version": "2406.10304v1",
+  "title": "Enhancing Voice Wake-Up for Dysarthria: Mandarin Dysarthria Speech Corpus Release and Customized System Design",
+  "published": "2024-06-14",
+  "updated": "2024-06-14",
+  "authors": [
+   "Ming Gao",
+   "Hang Chen",
+   "Jun Du",
+   "Xin Xu",
+   "Hongxiao Guo",
+   "Hui Bu",
+   "Jianxing Yang",
+   "Ming Li",
+   "Chin-Hui Lee"
+  ],
+  "categories": [
+   "cs.CL"
+  ],
+  "comment": "to be published in Interspeech 2024",
+  "journal": "",
+  "abstract": "Smart home technology has gained widespread adoption, facilitating effortless control of devices through voice commands. However, individuals with dysarthria, a motor speech disorder, face challenges due to the variability of their speech. This paper addresses the wake-up word spotting (WWS) task for dysarthric individuals, aiming to integrate them into real-world applications. To support this, we release the open-source Mandarin Dysarthria Speech Corpus (MDSC), a dataset designed for dysarthric individuals in home environments. MDSC encompasses information on age, gender, disease types, and intelligibility evaluations. Furthermore, we perform comprehensive experimental analysis on MDSC, highlighting the challenges encountered. We also develop a customized dysarthria WWS system that showcases robustness in handling intelligibility and achieving exceptional performance. MDSC will be released on https://www.aishelltech.com/AISHELL_6B.",
+  "url": "https://arxiv.org/abs/2406.10304",
+  "pdf": "https://arxiv.org/pdf/2406.10304",
+  "category": "4-zeroshot",
+  "file": "2024-06_Enhancing-Voice-Wake-Up-for-Dysarthria-Mandarin-Dysarthria-S_2406.10304.pdf",
+  "pid": "P52",
+  "venue_short": "Interspeech 2024"
+ },
+ {
+  "id": "2508.21248",
+  "version": "2508.21248v1",
+  "title": "Zero-Shot KWS for Children's Speech using Layer-Wise Features from SSL Models",
+  "published": "2025-08-28",
+  "updated": "2025-08-28",
+  "authors": [
+   "Subham Kutum",
+   "Abhijit Sinha",
+   "Hemant Kumar Kathania",
+   "Sudarsana Reddy Kadiri",
+   "Mahesh Chandra Govil"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.AI",
+   "cs.HC",
+   "cs.SD",
+   "eess.SP"
+  ],
+  "comment": "Accepted",
+  "journal": "Pattern Recognition Letters 2025",
+  "abstract": "Numerous methods have been proposed to enhance Keyword Spotting (KWS) in adult speech, but children's speech presents unique challenges for KWS systems due to its distinct acoustic and linguistic characteristics. This paper introduces a zero-shot KWS approach that leverages state-of-the-art self-supervised learning (SSL) models, including Wav2Vec2, HuBERT and Data2Vec. Features are extracted layer-wise from these SSL models and used to train a Kaldi-based DNN KWS system. The WSJCAM0 adult speech dataset was used for training, while the PFSTAR children's speech dataset was used for testing, demonstrating the zero-shot capability of our method. Our approach achieved state-of-the-art results across all keyword sets for children's speech. Notably, the Wav2Vec2 model, particularly layer 22, performed the best, delivering an ATWV score of 0.691, a MTWV score of 0.7003 and probability of false alarm and probability of miss of 0.0164 and 0.0547 respectively, for a set of 30 keywords. Furthermore, age-specific performance evaluation confirmed the system's effectiveness across different age groups of children. To assess the system's robustness against noise, additional experiments were conducted using the best-performing layer of the best-performing Wav2Vec2 model. The results demonstrated a significant improvement over traditional MFCC-based baseline, emphasizing the potential of SSL embeddings even in noisy conditions. To further generalize the KWS framework, the experiments were repeated for an additional CMU dataset. Overall the results highlight the significant contribution of SSL features in enhancing Zero-Shot KWS performance for children's speech, effectively addressing the challenges associated with the distinct characteristics of child speakers.",
+  "url": "https://arxiv.org/abs/2508.21248",
+  "pdf": "https://arxiv.org/pdf/2508.21248",
+  "category": "4-zeroshot",
+  "file": "2025-08_Zero-Shot-KWS-for-Children-s-Speech-using-Layer-Wise-Feature_2508.21248.pdf",
+  "pid": "P53",
+  "venue_short": "arXiv 预印本（Accepted）"
+ },
+ {
+  "id": "2510.10740",
+  "version": "2510.10740v1",
+  "title": "Dual Data Scaling for Robust Two-Stage User-Defined Keyword Spotting",
+  "published": "2025-10-12",
+  "updated": "2025-10-12",
+  "authors": [
+   "Zhiqi Ai",
+   "Han Cheng",
+   "Yuxin Wang",
+   "Shiyi Mu",
+   "Shugong Xu",
+   "Yongjin Zhou"
+  ],
+  "categories": [
+   "cs.SD"
+  ],
+  "comment": "5 pages, 3 figures",
+  "journal": "",
+  "abstract": "In this paper, we propose DS-KWS, a two-stage framework for robust user-defined keyword spotting. It combines a CTC-based method with a streaming phoneme search module to locate candidate segments, followed by a QbyT-based method with a phoneme matcher module for verification at both the phoneme and utterance levels. To further improve performance, we introduce a dual data scaling strategy: (1) expanding the ASR corpus from 460 to 1,460 hours to strengthen the acoustic model; and (2) leveraging over 155k anchor classes to train the phoneme matcher, significantly enhancing the distinction of confusable words. Experiments on LibriPhrase show that DS-KWS significantly outperforms existing methods, achieving 6.13\\% EER and 97.85\\% AUC on the Hard subset. On Hey-Snips, it achieves zero-shot performance comparable to full-shot trained models, reaching 99.13\\% recall at one false alarm per hour.",
+  "url": "https://arxiv.org/abs/2510.10740",
+  "pdf": "https://arxiv.org/pdf/2510.10740",
+  "category": "4-zeroshot",
+  "file": "2025-10_Dual-Data-Scaling-for-Robust-Two-Stage-User-Defined-Keyword_2510.10740.pdf",
+  "pid": "P54",
+  "venue_short": "arXiv 预印本"
+ },
+ {
+  "id": "2601.16316",
+  "version": "2601.16316v1",
+  "title": "EdgeSpot: Efficient and High-Performance Few-Shot Model for Keyword Spotting",
+  "published": "2026-01-22",
+  "updated": "2026-01-22",
+  "authors": [
+   "Oguzhan Buyuksolak",
+   "Alican Gok",
+   "Osman Erman Okman"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.CL",
+   "cs.SD"
+  ],
+  "comment": "Accepted to be presented in IEEE ICASSP 2026",
+  "journal": "",
+  "abstract": "We introduce an efficient few-shot keyword spotting model for edge devices, EdgeSpot, that pairs an optimized version of a BC-ResNet-based acoustic backbone with a trainable Per-Channel Energy Normalization frontend and lightweight temporal self-attention. Knowledge distillation is utilized during training by employing a self-supervised teacher model, optimized with Sub-center ArcFace loss. This study demonstrates that the EdgeSpot model consistently provides better accuracy at a fixed false-alarm rate (FAR) than strong BC-ResNet baselines. The largest variant, EdgeSpot-4, improves the 10-shot accuracy at 1% FAR from 73.7% to 82.0%, which requires only 29.4M MACs with 128k parameters.",
+  "url": "https://arxiv.org/abs/2601.16316",
+  "pdf": "https://arxiv.org/pdf/2601.16316",
+  "category": "4-zeroshot",
+  "file": "2026-01_EdgeSpot-Efficient-and-High-Performance-Few-Shot-Model-for-K_2601.16316.pdf",
+  "pid": "P55",
+  "venue_short": "ICASSP 2026"
+ },
+ {
+  "id": "2603.02247",
+  "version": "2603.02247v1",
+  "title": "OnDA: On-device Channel Pruning for Efficient Personalized Keyword Spotting",
+  "published": "2026-02-25",
+  "updated": "2026-02-25",
+  "authors": [
+   "Matteo Risso",
+   "Alessio Burrello",
+   "Daniele Jahier Pagliari"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.LG",
+   "cs.SD"
+  ],
+  "comment": "Submitted for review at Interspeech2026",
+  "journal": "",
+  "abstract": "Always-on keyword spotting (KWS) demands on-device adaptation to cope with user- and environment-specific distribution shifts under tight latency and energy budgets. This paper proposes, for the first time, coupling weight adaptation (i.e., on-device training) with architectural adaptation, in the form of online structured channel pruning, for personalized on-device KWS. Starting from a state-of-the-art self-learning personalized KWS pipeline, we compare data-agnostic and data-aware pruning criteria applied on in-field pseudo-labelled user data. On the HeySnips and HeySnapdragon datasets, we achieve up to 9.63x model-size compression with respect to unpruned baselines at iso-task performance, measured as the accuracy at 0.5 false alarms per hour. When deploying our adaptation pipeline on a Jetson Orin Nano embedded GPU, we achieve up to 1.52x/1.57x and 1.64x/1.77x latency and energy-consumption improvements during online training/inference compared to weights-only adaptation.",
+  "url": "https://arxiv.org/abs/2603.02247",
+  "pdf": "https://arxiv.org/pdf/2603.02247",
+  "category": "4-zeroshot",
+  "file": "2026-02_OnDA-On-device-Channel-Pruning-for-Efficient-Personalized-Ke_2603.02247.pdf",
+  "pid": "P56",
+  "venue_short": "arXiv 预印本（投 Interspeech 2026）"
+ },
+ {
+  "id": "2603.18024",
+  "version": "2603.18024v1",
+  "title": "ProKWS: Personalized Keyword Spotting via Collaborative Learning of Phonemes and Prosody",
+  "published": "2026-03-05",
+  "updated": "2026-03-05",
+  "authors": [
+   "Jianan Pan",
+   "Yuanming Zhang",
+   "Kejie Huang"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.AI",
+   "cs.CL",
+   "cs.SD"
+  ],
+  "comment": "",
+  "journal": "",
+  "abstract": "Current keyword spotting systems primarily use phoneme-level matching to distinguish confusable words but ignore user-specific pronunciation traits like prosody (intonation, stress, rhythm). This paper presents ProKWS, a novel framework integrating fine-grained phoneme learning with personalized prosody modeling. We design a dual-stream encoder where one stream derives robust phonemic representations through contrastive learning, while the other extracts speaker-specific prosodic patterns. A collaborative fusion module dynamically combines phonemic and prosodic information, enhancing adaptability across acoustic environments. Experiments show ProKWS delivers highly competitive performance, comparable to state-of-the-art models on standard benchmarks and demonstrates strong robustness for personalized keywords with tone and intent variations.",
+  "url": "https://arxiv.org/abs/2603.18024",
+  "pdf": "https://arxiv.org/pdf/2603.18024",
+  "category": "4-zeroshot",
+  "file": "2026-03_ProKWS-Personalized-Keyword-Spotting-via-Collaborative-Learn_2603.18024.pdf",
+  "pid": "P57",
+  "venue_short": "arXiv 预印本"
+ },
+ {
+  "id": "2604.03689",
+  "version": "2604.03689v1",
+  "title": "MALEFA: Multi-grAnularity Learning and Effective False Alarm Suppression for Zero-shot Keyword Spotting",
+  "published": "2026-04-04",
+  "updated": "2026-04-04",
+  "authors": [
+   "Lo-Ya Li",
+   "Tien-Hong Lo",
+   "Jeih-Weih Hung",
+   "Shih-Chieh Huang",
+   "Berlin Chen"
+  ],
+  "categories": [
+   "eess.AS"
+  ],
+  "comment": "Accepted by ICASSP 2026. 5 pages, 4 figures",
+  "journal": "Proc. IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), 2026",
+  "abstract": "User-defined keyword spotting (KWS) without resorting to domain-specific pre-labeled training data is of fundamental importance in building adaptable and personalized voice interfaces. However, such systems are still faced with arduous challenges, including constrained computational resources and limited annotated training data. Existing methods also struggle to distinguish acoustically similar keywords, often leading to a pesky false alarm rate (FAR) in real-world deployments. To mitigate these limitations, we put forward MALEFA, a novel lightweight zero-shot KWS framework that jointly learns utterance- and phoneme-level alignments via cross-attention and a multi-granularity contrastive learning objective. Evaluations on four public benchmark datasets show that MALEFA achieves a high accuracy of 90%, significantly reducing FAR to 0.007% on the AMI dataset. Beyond its strong performance, MALEFA demonstrates high computational efficiency and can readily support real-time deployment on resource-constrained devices.",
+  "url": "https://arxiv.org/abs/2604.03689",
+  "pdf": "https://arxiv.org/pdf/2604.03689",
+  "category": "4-zeroshot",
+  "file": "2026-04_MALEFA-Multi-grAnularity-Learning-and-Effective-False-Alarm_2604.03689.pdf",
+  "pid": "P58",
+  "venue_short": "ICASSP 2026"
+ },
+ {
+  "id": "2606.20106",
+  "version": "2606.20106v2",
+  "title": "Personalized Keyword Spotting for User-Defined Keywords Leveraging Text-Independent Speaker Verification",
+  "published": "2026-06-18",
+  "updated": "2026-09-17",
+  "authors": [
+   "Ming-Hsiang Hu",
+   "Kuan-Tang Huang",
+   "Chien-Chun Wang",
+   "Hung-Shin Lee",
+   "Berlin Chen"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.SD"
+  ],
+  "comment": "Accepted to Interspeech 2026",
+  "journal": "",
+  "abstract": "User-defined keyword spotting (UD-KWS) enables zero-shot wake-word detection from text, but existing systems learn speaker-invariant representations that cannot reject impostors uttering the correct keyword. We address this dual zero-shot setting -- unseen keywords and unseen speakers -- with ZP-KWS, a lightweight framework combining a phoneme-supervised audio encoder with a GE2E-pretrained compact speaker encoder (about 0.9M parameters). Multiplicative late fusion at inference grants each branch independent veto power, supporting modes from conventional detection to strict speaker-gated activation without retraining. On LibriPhrase, Google Speech Commands, and Qualcomm datasets, ZP-KWS reduces target-only FRR at 1% FAR by up to 60% relative to the strongest baseline while maintaining competitive keyword detection, all within a 1.55M parameter budget for edge deployment.",
+  "url": "https://arxiv.org/abs/2606.20106",
+  "pdf": "https://arxiv.org/pdf/2606.20106",
+  "category": "4-zeroshot",
+  "file": "2026-06_Personalized-Keyword-Spotting-for-User-Defined-Keywords-Leve_2606.20106.pdf",
+  "pid": "P59",
+  "venue_short": "Interspeech 2026"
+ },
+ {
+  "id": "2102.04488",
+  "version": "2102.04488v1",
+  "title": "Wake Word Detection with Streaming Transformers",
+  "published": "2021-02-08",
+  "updated": "2021-02-08",
+  "authors": [
+   "Yiming Wang",
+   "Hang Lv",
+   "Daniel Povey",
+   "Lei Xie",
+   "Sanjeev Khudanpur"
+  ],
+  "categories": [
+   "cs.CL",
+   "cs.SD",
+   "eess.AS"
+  ],
+  "comment": "Accepted at IEEE ICASSP 2021. 5 pages, 3 figures",
+  "journal": "",
+  "abstract": "Modern wake word detection systems usually rely on neural networks for acoustic modeling. Transformers has recently shown superior performance over LSTM and convolutional networks in various sequence modeling tasks with their better temporal modeling power. However it is not clear whether this advantage still holds for short-range temporal modeling like wake word detection. Besides, the vanilla Transformer is not directly applicable to the task due to its non-streaming nature and the quadratic time and space complexity. In this paper we explore the performance of several variants of chunk-wise streaming Transformers tailored for wake word detection in a recently proposed LF-MMI system, including looking-ahead to the next chunk, gradient stopping, different positional embedding methods and adding same-layer dependency between chunks. Our experiments on the Mobvoi wake word dataset demonstrate that our proposed Transformer model outperforms the baseline convolution network by 25% on average in false rejection rate at the same false alarm rate with a comparable model size, while still maintaining linear complexity w.r.t. the sequence length.",
+  "url": "https://arxiv.org/abs/2102.04488",
+  "pdf": "https://arxiv.org/pdf/2102.04488",
+  "category": "5-systems",
+  "file": "2021-02_Wake-Word-Detection-with-Streaming-Transformers_2102.04488.pdf",
+  "pid": "P60",
+  "venue_short": "ICASSP 2021"
+ },
+ {
+  "id": "2111.04988",
+  "version": "2111.04988v1",
+  "title": "Ultra-Low Power Keyword Spotting at the Edge",
+  "published": "2021-11-09",
+  "updated": "2021-11-09",
+  "authors": [
+   "Mehmet Gorkem Ulkar",
+   "Osman Erman Okman"
+  ],
+  "categories": [
+   "cs.SD",
+   "cs.AI",
+   "eess.AS"
+  ],
+  "comment": "5 pages, 5 figures",
+  "journal": "",
+  "abstract": "Keyword spotting (KWS) has become an indispensable part of many intelligent devices surrounding us, as audio is one of the most efficient ways of interacting with these devices. The accuracy and performance of KWS solutions have been the main focus of the researchers, and thanks to deep learning, substantial progress has been made in this domain. However, as the use of KWS spreads into IoT devices, energy efficiency becomes a very critical requirement besides the performance. We believe KWS solutions that would seek power optimization both in the hardware and the neural network (NN) model architecture are advantageous over many solutions in the literature where mostly the architecture side of the problem is considered. In this work, we designed an optimized KWS CNN model by considering end-to-end energy efficiency for the deployment at MAX78000, an ultra-low-power CNN accelerator. With the combined hardware and model optimization approach, we achieve 96.3\\% accuracy for 12 classes while only consuming 251 uJ per inference. We compare our results with other small-footprint neural network-based KWS solutions in the literature. Additionally, we share the energy consumption of our model in power-optimized ARM Cortex-M4F to depict the effectiveness of the chosen hardware for the sake of clarity.",
+  "url": "https://arxiv.org/abs/2111.04988",
+  "pdf": "https://arxiv.org/pdf/2111.04988",
+  "category": "5-systems",
+  "file": "2021-11_Ultra-Low-Power-Keyword-Spotting-at-the-Edge_2111.04988.pdf",
+  "pid": "P61",
+  "venue_short": "arXiv 预印本"
+ },
+ {
+  "id": "2210.16743",
+  "version": "2210.16743v1",
+  "title": "WeKws: A production first small-footprint end-to-end Keyword Spotting Toolkit",
+  "published": "2022-10-30",
+  "updated": "2022-10-30",
+  "authors": [
+   "Jie Wang",
+   "Menglong Xu",
+   "Jingyong Hou",
+   "Binbin Zhang",
+   "Xiao-Lei Zhang",
+   "Lei Xie",
+   "Fuping Pan"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.SD"
+  ],
+  "comment": "",
+  "journal": "",
+  "abstract": "Keyword spotting (KWS) enables speech-based user interaction and gradually becomes an indispensable component of smart devices. Recently, end-to-end (E2E) methods have become the most popular approach for on-device KWS tasks. However, there is still a gap between the research and deployment of E2E KWS methods. In this paper, we introduce WeKws, a production-quality, easy-to-build, and convenient-to-be-applied E2E KWS toolkit. WeKws contains the implementations of several state-of-the-art backbone networks, making it achieve highly competitive results on three publicly available datasets. To make WeKws a pure E2E toolkit, we utilize a refined max-pooling loss to make the model learn the ending position of the keyword by itself, which significantly simplifies the training pipeline and makes WeKws very efficient to be applied in real-world scenarios. The toolkit is publicly available at https://github.com/wenet-e2e/wekws.",
+  "url": "https://arxiv.org/abs/2210.16743",
+  "pdf": "https://arxiv.org/pdf/2210.16743",
+  "category": "5-systems",
+  "file": "2022-10_WeKws-A-production-first-small-footprint-end-to-end-Keyword_2210.16743.pdf",
+  "pid": "P62",
+  "venue_short": "arXiv 预印本（WeKws 工具包）"
+ },
+ {
+  "id": "2307.02720",
+  "version": "2307.02720v1",
+  "title": "On-Device Constrained Self-Supervised Speech Representation Learning for Keyword Spotting via Knowledge Distillation",
+  "published": "2023-07-06",
+  "updated": "2023-07-06",
+  "authors": [
+   "Gene-Ping Yang",
+   "Yue Gu",
+   "Qingming Tang",
+   "Dongsu Du",
+   "Yuzong Liu"
+  ],
+  "categories": [
+   "cs.CL",
+   "cs.SD",
+   "eess.AS"
+  ],
+  "comment": "Accepted to Interspeech 2023",
+  "journal": "",
+  "abstract": "Large self-supervised models are effective feature extractors, but their application is challenging under on-device budget constraints and biased dataset collection, especially in keyword spotting. To address this, we proposed a knowledge distillation-based self-supervised speech representation learning (S3RL) architecture for on-device keyword spotting. Our approach used a teacher-student framework to transfer knowledge from a larger, more complex model to a smaller, light-weight model using dual-view cross-correlation distillation and the teacher's codebook as learning objectives. We evaluated our model's performance on an Alexa keyword spotting detection task using a 16.6k-hour in-house dataset. Our technique showed exceptional performance in normal and noisy conditions, demonstrating the efficacy of knowledge distillation methods in constructing self-supervised models for keyword spotting tasks while working within on-device resource constraints.",
+  "url": "https://arxiv.org/abs/2307.02720",
+  "pdf": "https://arxiv.org/pdf/2307.02720",
+  "category": "5-systems",
+  "file": "2023-07_On-Device-Constrained-Self-Supervised-Speech-Representation_2307.02720.pdf",
+  "venue_short": "Interspeech 2023",
+  "pid": "P63"
+ },
+ {
+  "id": "2403.13332",
+  "version": "2403.13332v1",
+  "title": "TDT-KWS: Fast And Accurate Keyword Spotting Using Token-and-duration Transducer",
+  "published": "2024-03-20",
+  "updated": "2024-03-20",
+  "authors": [
+   "Yu Xi",
+   "Hao Li",
+   "Baochen Yang",
+   "Haoyu Li",
+   "Hainan Xu",
+   "Kai Yu"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.SD"
+  ],
+  "comment": "Accepted by ICASSP2024",
+  "journal": "",
+  "abstract": "Designing an efficient keyword spotting (KWS) system that delivers exceptional performance on resource-constrained edge devices has long been a subject of significant attention. Existing KWS search algorithms typically follow a frame-synchronous approach, where search decisions are made repeatedly at each frame despite the fact that most frames are keyword-irrelevant. In this paper, we propose TDT-KWS, which leverages token-and-duration Transducers (TDT) for KWS tasks. We also propose a novel KWS task-specific decoding algorithm for Transducer-based models, which supports highly effective frame-asynchronous keyword search in streaming speech scenarios. With evaluations conducted on both the public Hey Snips and self-constructed LibriKWS-20 datasets, our proposed KWS-decoding algorithm produces more accurate results than conventional ASR decoding algorithms. Additionally, TDT-KWS achieves on-par or better wake word detection performance than both RNN-T and traditional TDT-ASR systems while achieving significant inference speed-up. Furthermore, experiments show that TDT-KWS is more robust to noisy environments compared to RNN-T KWS.",
+  "url": "https://arxiv.org/abs/2403.13332",
+  "pdf": "https://arxiv.org/pdf/2403.13332",
+  "category": "5-systems",
+  "file": "2024-03_TDT-KWS-Fast-And-Accurate-Keyword-Spotting-Using-Token-and-d_2403.13332.pdf",
+  "pid": "P64",
+  "venue_short": "ICASSP 2024"
+ },
+ {
+  "id": "2412.12614",
+  "version": "2412.12614v2",
+  "title": "NTC-KWS: Noise-aware CTC for Robust Keyword Spotting",
+  "published": "2024-12-17",
+  "updated": "2024-12-24",
+  "authors": [
+   "Yu Xi",
+   "Haoyu Li",
+   "Hao Li",
+   "Jiaqi Guo",
+   "Xu Li",
+   "Wen Ding",
+   "Kai Yu"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.SD"
+  ],
+  "comment": "Accepted by ICASSP 2025",
+  "journal": "",
+  "abstract": "In recent years, there has been a growing interest in designing small-footprint yet effective Connectionist Temporal Classification based keyword spotting (CTC-KWS) systems. They are typically deployed on low-resource computing platforms, where limitations on model size and computational capacity create bottlenecks under complicated acoustic scenarios. Such constraints often result in overfitting and confusion between keywords and background noise, leading to high false alarms. To address these issues, we propose a noise-aware CTC-based KWS (NTC-KWS) framework designed to enhance model robustness in noisy environments, particularly under extremely low signal-to-noise ratios. Our approach introduces two additional noise-modeling wildcard arcs into the training and decoding processes based on weighted finite state transducer (WFST) graphs: self-loop arcs to address noise insertion errors and bypass arcs to handle masking and interference caused by excessive noise. Experiments on clean and noisy Hey Snips show that NTC-KWS outperforms state-of-the-art (SOTA) end-to-end systems and CTC-KWS baselines across various acoustic conditions, with particularly strong performance in low SNR scenarios.",
+  "url": "https://arxiv.org/abs/2412.12614",
+  "pdf": "https://arxiv.org/pdf/2412.12614",
+  "category": "5-systems",
+  "file": "2024-12_NTC-KWS-Noise-aware-CTC-for-Robust-Keyword-Spotting_2412.12614.pdf",
+  "pid": "P65",
+  "venue_short": "ICASSP 2025"
+ },
+ {
+  "id": "2412.12635",
+  "version": "2412.12635v2",
+  "title": "Streaming Keyword Spotting Boosted by Cross-layer Discrimination Consistency",
+  "published": "2024-12-17",
+  "updated": "2024-12-24",
+  "authors": [
+   "Yu Xi",
+   "Haoyu Li",
+   "Xiaoyu Gu",
+   "Hao Li",
+   "Yidi Jiang",
+   "Kai Yu"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.SD"
+  ],
+  "comment": "Accepted by ICASSP2025",
+  "journal": "",
+  "abstract": "Connectionist Temporal Classification (CTC), a non-autoregressive training criterion, is widely used in online keyword spotting (KWS). However, existing CTC-based KWS decoding strategies either rely on Automatic Speech Recognition (ASR), which performs suboptimally due to its broad search over the acoustic space without keyword-specific optimization, or on KWS-specific decoding graphs, which are complex to implement and maintain. In this work, we propose a streaming decoding algorithm enhanced by Cross-layer Discrimination Consistency (CDC), tailored for CTC-based KWS. Specifically, we introduce a streamlined yet effective decoding algorithm capable of detecting the start of the keyword at any arbitrary position. Furthermore, we leverage discrimination consistency information across layers to better differentiate between positive and false alarm samples. Our experiments on both clean and noisy Hey Snips datasets show that the proposed streaming decoding strategy outperforms ASR-based and graph-based KWS baselines. The CDC-boosted decoding further improves performance, yielding an average absolute recall improvement of 6.8% and a 46.3% relative reduction in the miss rate compared to the graph-based KWS baseline, with a very low false alarm rate of 0.05 per hour.",
+  "url": "https://arxiv.org/abs/2412.12635",
+  "pdf": "https://arxiv.org/pdf/2412.12635",
+  "category": "5-systems",
+  "file": "2024-12_Streaming-Keyword-Spotting-Boosted-by-Cross-layer-Discrimina_2412.12635.pdf",
+  "pid": "P66",
+  "venue_short": "ICASSP 2025"
+ },
+ {
+  "id": "2505.11817",
+  "version": "2505.11817v1",
+  "title": "AnalyticKWS: Towards Exemplar-Free Analytic Class Incremental Learning for Small-footprint Keyword Spotting",
+  "published": "2025-05-17",
+  "updated": "2025-05-17",
+  "authors": [
+   "Yang Xiao",
+   "Tianyi Peng",
+   "Rohan Kumar Das",
+   "Yuchen Hu",
+   "Huiping Zhuang"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.LG",
+   "cs.SD"
+  ],
+  "comment": "Accepted by ACL 2025",
+  "journal": "",
+  "abstract": "Keyword spotting (KWS) offers a vital mechanism to identify spoken commands in voice-enabled systems, where user demands often shift, requiring models to learn new keywords continually over time. However, a major problem is catastrophic forgetting, where models lose their ability to recognize earlier keywords. Although several continual learning methods have proven their usefulness for reducing forgetting, most existing approaches depend on storing and revisiting old data to combat catastrophic forgetting. Though effective, these methods face two practical challenges: 1) privacy risks from keeping user data and 2) large memory and time consumption that limit deployment on small devices. To address these issues, we propose an exemplar-free Analytic Continual Learning (AnalyticKWS) method that updates model parameters without revisiting earlier data. Inspired by efficient learning principles, AnalyticKWS computes a closed-form analytical solution for model updates and requires only a single epoch of adaptation for incoming keywords. AnalyticKWS demands fewer computational resources by avoiding gradient-based updates and does not store old data. By eliminating the need for back-propagation during incremental learning, the model remains lightweight and efficient. As a result, AnalyticKWS meets the challenges mentioned earlier and suits resource-limited settings well. Extensive experiments on various datasets and settings show that AnalyticKWS consistently outperforms existing continual learning methods.",
+  "url": "https://arxiv.org/abs/2505.11817",
+  "pdf": "https://arxiv.org/pdf/2505.11817",
+  "category": "5-systems",
+  "file": "2025-05_AnalyticKWS-Towards-Exemplar-Free-Analytic-Class-Incremental_2505.11817.pdf",
+  "venue_short": "ACL 2025",
+  "pid": "P67"
+ },
+ {
+  "id": "2508.04857",
+  "version": "2508.04857v1",
+  "title": "Keyword Spotting with Hyper-Matched Filters for Small Footprint Devices",
+  "published": "2025-08-06",
+  "updated": "2025-08-06",
+  "authors": [
+   "Yael Segal-Feldman",
+   "Ann R. Bradlow",
+   "Matthew Goldrick",
+   "Joseph Keshet"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.LG",
+   "cs.SD"
+  ],
+  "comment": "pre-print",
+  "journal": "",
+  "abstract": "Open-vocabulary keyword spotting (KWS) refers to the task of detecting words or terms within speech recordings, regardless of whether they were included in the training data. This paper introduces an open-vocabulary keyword spotting model with state-of-the-art detection accuracy for small-footprint devices. The model is composed of a speech encoder, a target keyword encoder, and a detection network. The speech encoder is either a tiny Whisper or a tiny Conformer. The target keyword encoder is implemented as a hyper-network that takes the desired keyword as a character string and generates a unique set of weights for a convolutional layer, which can be considered as a keyword-specific matched filter. The detection network uses the matched-filter weights to perform a keyword-specific convolution, which guides the cross-attention mechanism of a Perceiver module in determining whether the target term appears in the recording. The results indicate that our system achieves state-of-the-art detection performance and generalizes effectively to out-of-domain conditions, including second-language (L2) speech. Notably, our smallest model, with just 4.2 million parameters, matches or outperforms models that are several times larger, demonstrating both efficiency and robustness.",
+  "url": "https://arxiv.org/abs/2508.04857",
+  "pdf": "https://arxiv.org/pdf/2508.04857",
+  "category": "5-systems",
+  "file": "2025-08_Keyword-Spotting-with-Hyper-Matched-Filters-for-Small-Footpr_2508.04857.pdf",
+  "pid": "P68",
+  "venue_short": "arXiv 预印本"
+ },
+ {
+  "id": "2508.07363",
+  "version": "2508.07363v1",
+  "title": "Keyword Mamba: Spoken Keyword Spotting with State Space Models",
+  "published": "2025-08-10",
+  "updated": "2025-08-10",
+  "authors": [
+   "Hanyu Ding",
+   "Wenlong Dong",
+   "Qirong Mao"
+  ],
+  "categories": [
+   "cs.SD",
+   "eess.AS"
+  ],
+  "comment": "Under peer review",
+  "journal": "",
+  "abstract": "Keyword spotting (KWS) is an essential task in speech processing. It is widely used in voice assistants and smart devices. Deep learning models like CNNs, RNNs, and Transformers have performed well in KWS. However, they often struggle to handle long-term patterns and stay efficient at the same time. In this work, we present Keyword Mamba, a new architecture for KWS. It uses a neural state space model (SSM) called Mamba. We apply Mamba along the time axis and also explore how it can replace the self-attention part in Transformer models. We test our model on the Google Speech Commands datasets. The results show that Keyword Mamba reaches strong accuracy with fewer parameters and lower computational cost. To our knowledge, this is the first time a state space model has been used for KWS. These results suggest that Mamba has strong potential in speech-related tasks.",
+  "url": "https://arxiv.org/abs/2508.07363",
+  "pdf": "https://arxiv.org/pdf/2508.07363",
+  "category": "5-systems",
+  "file": "2025-08_Keyword-Mamba-Spoken-Keyword-Spotting-with-State-Space-Model_2508.07363.pdf",
+  "pid": "P69",
+  "venue_short": "arXiv 预印本（审稿中）"
+ },
+ {
+  "id": "2509.07051",
+  "version": "2509.07051v1",
+  "title": "End-to-End Efficiency in Keyword Spotting: A System-Level Approach for Embedded Microcontrollers",
+  "published": "2025-09-08",
+  "updated": "2025-09-08",
+  "authors": [
+   "Pietro Bartoli",
+   "Tommaso Bondini",
+   "Christian Veronesi",
+   "Andrea Giudici",
+   "Niccolò Antonello",
+   "Franco Zappa"
+  ],
+  "categories": [
+   "cs.SD",
+   "cs.LG"
+  ],
+  "comment": "4 pages, 2 figures, 1 table. Accepted for publication in IEEE Sensors 2025. \\c{opyright} 2025 IEEE. Personal use permitted. Permission from IEEE required for all other uses",
+  "journal": "",
+  "abstract": "Keyword spotting (KWS) is a key enabling technology for hands-free interaction in embedded and IoT devices, where stringent memory and energy constraints challenge the deployment of AI-enabeld devices. In this work, we systematically evaluate and compare several state-of-the-art lightweight neural network architectures, including DS-CNN, LiCoNet, and TENet, alongside our proposed Typman-KWS (TKWS) architecture built upon MobileNet, specifically designed for efficient KWS on microcontroller units (MCUs). Unlike prior studies focused solely on model inference, our analysis encompasses the entire processing pipeline, from Mel-Frequency Cepstral Coefficient (MFCC) feature extraction to neural inference, and is benchmarked across three STM32 platforms (N6, H7, and U5). Our results show that TKWS with three residual blocks achieves up to 92.4% F1-score with only 14.4k parameters, reducing memory footprint without compromising the accuracy. Moreover, the N6 MCU with integrated neural acceleration achieves the best energy-delay product (EDP), enabling efficient, low-latency operation even with high-resolution features. Our findings highlight the model accuracy alone does not determine real-world effectiveness; rather, optimal keyword spotting deployments require careful consideration of feature extraction parameters and hardware-specific optimization.",
+  "url": "https://arxiv.org/abs/2509.07051",
+  "pdf": "https://arxiv.org/pdf/2509.07051",
+  "category": "5-systems",
+  "file": "2025-09_End-to-End-Efficiency-in-Keyword-Spotting-A-System-Level-App_2509.07051.pdf",
+  "pid": "P70",
+  "venue_short": "IEEE Sensors 2025"
+ },
+ {
+  "id": "2512.15124",
+  "version": "2512.15124v2",
+  "title": "Synaspot: A Lightweight, Streaming Multi-modal Framework for Keyword Spotting with Audio-Text Synergy",
+  "published": "2025-12-17",
+  "updated": "2026-08-12",
+  "authors": [
+   "Kewei Li",
+   "Yinan Zhong",
+   "Xiaotao Liang",
+   "Tianchi Dai",
+   "Shaofei Xue"
+  ],
+  "categories": [
+   "cs.SD"
+  ],
+  "comment": "Accepted by IEEE ICASSP 2026",
+  "journal": "",
+  "abstract": "Open-vocabulary keyword spotting (KWS) in continuous speech streams holds significant practical value across a wide range of real-world applications. While increasing attention has been paid to the role of different modalities in KWS, their effectiveness has been acknowledged. However, the increased parameter cost from multimodal integration and the constraints of end-to-end deployment have limited the practical applicability of such models. To address these challenges, we propose a lightweight, streaming multi-modal framework. First, we focus on multimodal enrollment features and reduce speaker-specific (voiceprint) information in the speech enrollment to extract speaker-irrelevant characteristics. Second, we effectively fuse speech and text features. Finally, we introduce a streaming decoding framework that only requires the encoder to extract features, which are then mathematically decoded with our three modal representations. Experiments on LibriPhase and WenetPrase demonstrate the performance of our model. Compared to existing streaming approaches, our method achieves better performance with significantly fewer parameters.",
+  "url": "https://arxiv.org/abs/2512.15124",
+  "pdf": "https://arxiv.org/pdf/2512.15124",
+  "category": "5-systems",
+  "file": "2025-12_Synaspot-A-Lightweight-Streaming-Multi-modal-Framework-for-K_2512.15124.pdf",
+  "pid": "P71",
+  "venue_short": "ICASSP 2026"
+ },
+ {
+  "id": "2109.09958",
+  "version": "2109.09958v1",
+  "title": "FakeWake: Understanding and Mitigating Fake Wake-up Words of Voice Assistants",
+  "published": "2021-09-21",
+  "updated": "2021-09-21",
+  "authors": [
+   "Yanjiao Chen",
+   "Yijie Bai",
+   "Richard Mitev",
+   "Kaibo Wang",
+   "Ahmad-Reza Sadeghi",
+   "Wenyuan Xu"
+  ],
+  "categories": [
+   "cs.LG",
+   "cs.CR"
+  ],
+  "comment": "",
+  "journal": "",
+  "abstract": "In the area of Internet of Things (IoT) voice assistants have become an important interface to operate smart speakers, smartphones, and even automobiles. To save power and protect user privacy, voice assistants send commands to the cloud only if a small set of pre-registered wake-up words are detected. However, voice assistants are shown to be vulnerable to the FakeWake phenomena, whereby they are inadvertently triggered by innocent-sounding fuzzy words. In this paper, we present a systematic investigation of the FakeWake phenomena from three aspects. To start with, we design the first fuzzy word generator to automatically and efficiently produce fuzzy words instead of searching through a swarm of audio materials. We manage to generate 965 fuzzy words covering 8 most popular English and Chinese smart speakers. To explain the causes underlying the FakeWake phenomena, we construct an interpretable tree-based decision model, which reveals phonetic features that contribute to false acceptance of fuzzy words by wake-up word detectors. Finally, we propose remedies to mitigate the effect of FakeWake. The results show that the strengthened models are not only resilient to fuzzy words but also achieve better overall performance on original training datasets.",
+  "url": "https://arxiv.org/abs/2109.09958",
+  "pdf": "https://arxiv.org/pdf/2109.09958",
+  "category": "6-robust",
+  "file": "2021-09_FakeWake-Understanding-and-Mitigating-Fake-Wake-up-Words-of_2109.09958.pdf",
+  "pid": "P72",
+  "venue_short": "arXiv 预印本"
+ },
+ {
+  "id": "2305.12331",
+  "version": "2305.12331v3",
+  "title": "DCCRN-KWS: an audio bias based model for noise robust small-footprint keyword spotting",
+  "published": "2023-05-21",
+  "updated": "2023-06-13",
+  "authors": [
+   "Shubo Lv",
+   "Xiong Wang",
+   "Sining Sun",
+   "Long Ma",
+   "Lei Xie"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.SD"
+  ],
+  "comment": "Accepted by INTERSPEECH2023",
+  "journal": "",
+  "abstract": "Real-world complex acoustic environments especially the ones with a low signal-to-noise ratio (SNR) will bring tremendous challenges to a keyword spotting (KWS) system. Inspired by the recent advances of neural speech enhancement and context bias in speech recognition, we propose a robust audio context bias based DCCRN-KWS model to address this challenge. We form the whole architecture as a multi-task learning framework for both denosing and keyword spotting, where the DCCRN encoder is connected with the KWS model. Helped with the denoising task, we further introduce an audio context bias module to leverage the real keyword samples and bias the network to better iscriminate keywords in noisy conditions. Feature merge and complex context linear modules are also introduced to strength such discrimination and to effectively leverage contextual information respectively. Experiments on the internal challenging dataset and the HIMIYA public dataset show that our DCCRN-KWS system is superior in performance, while ablation study demonstrates the good design of the whole model.",
+  "url": "https://arxiv.org/abs/2305.12331",
+  "pdf": "https://arxiv.org/pdf/2305.12331",
+  "category": "6-robust",
+  "file": "2023-05_DCCRN-KWS-an-audio-bias-based-model-for-noise-robust-small-f_2305.12331.pdf",
+  "pid": "P73",
+  "venue_short": "Interspeech 2023"
+ },
+ {
+  "id": "2309.09552",
+  "version": "2309.09552v4",
+  "title": "A Multitask Training Approach to Enhance Whisper with Contextual Biasing and Open-Vocabulary Keyword Spotting",
+  "published": "2023-09-18",
+  "updated": "2024-06-06",
+  "authors": [
+   "Yuang Li",
+   "Min Zhang",
+   "Chang Su",
+   "Yinglu Li",
+   "Xiaosong Qiao",
+   "Mengxin Ren",
+   "Miaomiao Ma",
+   "Daimeng Wei",
+   "Shimin Tao",
+   "Hao Yang"
+  ],
+  "categories": [
+   "cs.AI",
+   "cs.CL"
+  ],
+  "comment": "5 pages, 2 figures, Accepted to InterSpeech 2024",
+  "journal": "",
+  "abstract": "The recognition of rare named entities, such as personal names and terminologies, is challenging for automatic speech recognition (ASR) systems, especially when they are not frequently observed in the training data. In this paper, we introduce keyword spotting enhanced Whisper (KWS-Whisper), a novel ASR system that leverages the Whisper model and performs open-vocabulary keyword spotting (OV-KWS) on the hidden states of the Whisper encoder to recognize user-defined named entities. These entities serve as prompts for the Whisper decoder. To optimize the model, we propose a multitask training approach that learns OV-KWS and contextual-ASR tasks. We evaluate our approach on Chinese Aishell hot word subsets and two internal code-switching test sets and show that it significantly improves the entity recall compared to the original Whisper model. Moreover, we demonstrate that the OV-KWS can be a plug-and-play module to enhance the ASR error correction methods and frozen Whisper models.",
+  "url": "https://arxiv.org/abs/2309.09552",
+  "pdf": "https://arxiv.org/pdf/2309.09552",
+  "category": "6-robust",
+  "file": "2023-09_A-Multitask-Training-Approach-to-Enhance-Whisper-with-Contex_2309.09552.pdf",
+  "pid": "P74",
+  "venue_short": "Interspeech 2024"
+ },
+ {
+  "id": "2309.12914",
+  "version": "2309.12914v1",
+  "title": "VIC-KD: Variance-Invariance-Covariance Knowledge Distillation to Make Keyword Spotting More Robust Against Adversarial Attacks",
+  "published": "2023-09-22",
+  "updated": "2023-09-22",
+  "authors": [
+   "Heitor R. Guimarães",
+   "Arthur Pimentel",
+   "Anderson Avila",
+   "Tiago H. Falk"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.SD"
+  ],
+  "comment": "Submitted to ICASSP 2024",
+  "journal": "",
+  "abstract": "Keyword spotting (KWS) refers to the task of identifying a set of predefined words in audio streams. With the advances seen recently with deep neural networks, it has become a popular technology to activate and control small devices, such as voice assistants. Relying on such models for edge devices, however, can be challenging due to hardware constraints. Moreover, as adversarial attacks have increased against voice-based technologies, developing solutions robust to such attacks has become crucial. In this work, we propose VIC-KD, a robust distillation recipe for model compression and adversarial robustness. Using self-supervised speech representations, we show that imposing geometric priors to the latent representations of both Teacher and Student models leads to more robust target models. Experiments on the Google Speech Commands datasets show that the proposed methodology improves upon current state-of-the-art robust distillation methods, such as ARD and RSLAD, by 12% and 8% in robust accuracy, respectively.",
+  "url": "https://arxiv.org/abs/2309.12914",
+  "pdf": "https://arxiv.org/pdf/2309.12914",
+  "category": "6-robust",
+  "file": "2023-09_VIC-KD-Variance-Invariance-Covariance-Knowledge-Distillation_2309.12914.pdf",
+  "pid": "P75",
+  "venue_short": "arXiv 预印本（投 ICASSP 2024）"
+ },
+ {
+  "id": "2403.18560",
+  "version": "2403.18560v1",
+  "title": "Noise-Robust Keyword Spotting through Self-supervised Pretraining",
+  "published": "2024-03-27",
+  "updated": "2024-03-27",
+  "authors": [
+   "Jacob Mørk",
+   "Holger Severin Bovbjerg",
+   "Gergely Kiss",
+   "Zheng-Hua Tan"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.LG",
+   "cs.SD"
+  ],
+  "comment": "",
+  "journal": "",
+  "abstract": "Voice assistants are now widely available, and to activate them a keyword spotting (KWS) algorithm is used. Modern KWS systems are mainly trained using supervised learning methods and require a large amount of labelled data to achieve a good performance. Leveraging unlabelled data through self-supervised learning (SSL) has been shown to increase the accuracy in clean conditions. This paper explores how SSL pretraining such as Data2Vec can be used to enhance the robustness of KWS models in noisy conditions, which is under-explored. Models of three different sizes are pretrained using different pretraining approaches and then fine-tuned for KWS. These models are then tested and compared to models trained using two baseline supervised learning methods, one being standard training using clean data and the other one being multi-style training (MTR). The results show that pretraining and fine-tuning on clean data is superior to supervised learning on clean data across all testing conditions, and superior to supervised MTR for testing conditions of SNR above 5 dB. This indicates that pretraining alone can increase the model's robustness. Finally, it is found that using noisy data for pretraining models, especially with the Data2Vec-denoising approach, significantly enhances the robustness of KWS models in noisy conditions.",
+  "url": "https://arxiv.org/abs/2403.18560",
+  "pdf": "https://arxiv.org/pdf/2403.18560",
+  "category": "6-robust",
+  "file": "2024-03_Noise-Robust-Keyword-Spotting-through-Self-supervised-Pretra_2403.18560.pdf",
+  "pid": "P76",
+  "venue_short": "arXiv 预印本"
+ },
+ {
+  "id": "2505.14600",
+  "version": "2505.14600v1",
+  "title": "AdaKWS: Towards Robust Keyword Spotting with Test-Time Adaptation",
+  "published": "2025-05-20",
+  "updated": "2025-05-20",
+  "authors": [
+   "Yang Xiao",
+   "Tianyi Peng",
+   "Yanghao Zhou",
+   "Rohan Kumar Das"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.SD"
+  ],
+  "comment": "Accepted by Interspeech 2025",
+  "journal": "",
+  "abstract": "Spoken keyword spotting (KWS) aims to identify keywords in audio for wide applications, especially on edge devices. Current small-footprint KWS systems focus on efficient model designs. However, their inference performance can decline in unseen environments or noisy backgrounds. Test-time adaptation (TTA) helps models adapt to test samples without needing the original training data. In this study, we present AdaKWS, the first TTA method for robust KWS to the best of our knowledge. Specifically, 1) We initially optimize the model's confidence by selecting reliable samples based on prediction entropy minimization and adjusting the normalization statistics in each batch. 2) We introduce pseudo-keyword consistency (PKC) to identify critical, reliable features without overfitting to noise. Our experiments show that AdaKWS outperforms other methods across various conditions, including Gaussian noise and real-scenario noises. The code will be released in due course.",
+  "url": "https://arxiv.org/abs/2505.14600",
+  "pdf": "https://arxiv.org/pdf/2505.14600",
+  "category": "6-robust",
+  "file": "2025-05_AdaKWS-Towards-Robust-Keyword-Spotting-with-Test-Time-Adapta_2505.14600.pdf",
+  "pid": "P77",
+  "venue_short": "Interspeech 2025"
+ },
+ {
+  "id": "2603.05821",
+  "version": "2603.05821v2",
+  "title": "ImKWS: Test-Time Adaptation for Keyword Spotting with Class Imbalance",
+  "published": "2026-03-06",
+  "updated": "2026-06-17",
+  "authors": [
+   "Hanyu Ding",
+   "Yang Xiao",
+   "Jiaheng Dong",
+   "Ting Dang"
+  ],
+  "categories": [
+   "eess.AS"
+  ],
+  "comment": "Accepted by Interspeech 2026",
+  "journal": "",
+  "abstract": "Keyword spotting (KWS) identifies words for voice assistants, but environmental noise frequently reduces accuracy. Standard adaptation fixes this issue and strictly requires original or labeled audio. Test-time adaptation (TTA) solves this data constraint using only unlabeled test audio. However, current methods fail to handle the severe imbalance between rare keywords and frequent background sounds. Consequently, standard entropy minimization becomes overconfident and heavily biased toward the frequent background class. To overcome this problem, we propose a TTA method named ImKWS. Our approach splits the entropy process into a reward branch and a penalty branch with separate update strengths. Furthermore, we enforce consistency across multiple audio transformations to ensure stable model updates. Experiments on the Google Speech Commands dataset indicate ImKWS achieves reliable adaptation in realistic imbalanced scenarios. The code is available on GitHub.",
+  "url": "https://arxiv.org/abs/2603.05821",
+  "pdf": "https://arxiv.org/pdf/2603.05821",
+  "category": "6-robust",
+  "file": "2026-03_ImKWS-Test-Time-Adaptation-for-Keyword-Spotting-with-Class-I_2603.05821.pdf",
+  "venue_short": "Interspeech 2026",
+  "pid": "P78"
+ },
+ {
+  "id": "kespeech2021",
+  "title": "KeSpeech: An Open Source Speech Dataset of Mandarin and Its Eight Subdialects",
+  "published": "2021-10-01",
+  "authors": [
+   "Zhiyuan Tang",
+   "Dong Wang",
+   "Yanguang Xu",
+   "Jianwei Sun",
+   "Xiaoning Lei",
+   "Shuaijie She",
+   "Shujie Liu",
+   "Shuran Zhou",
+   "Rui Yan",
+   "Chenjia Lv",
+   "Yang Han",
+   "Wei Zou",
+   "Xian Shi",
+   "et al."
+  ],
+  "url": "https://openreview.net/forum?id=b3Zoeq2sCLq",
+  "pdf": "https://openreview.net/pdf?id=b3Zoeq2sCLq",
+  "category": "7-data",
+  "abstract": "KeSpeech is an open-source Mandarin speech dataset covering standard Mandarin and eight subdialects, with about 1,542 hours of audio from 27,237 speakers across 34 cities. It provides speaker metadata and is designed for dialect/accent-robust Mandarin speech processing.",
+  "file": "2021-10_KeSpeech-An-Open-Source-Speech-Dataset-of-Mandarin-and-Its-E_kespeech2021.pdf",
+  "venue": "NeurIPS 2021 Datasets and Benchmarks Track",
+  "pid": "P79",
+  "venue_short": "NeurIPS 2021 Datasets & Benchmarks Track"
+ },
+ {
+  "id": "2110.03370",
+  "version": "2110.03370",
+  "title": "WenetSpeech: A 10000+ Hours Multi-domain Mandarin Corpus for Speech Recognition",
+  "published": "2021-10-07",
+  "updated": "2021-10-07",
+  "authors": [
+   "Binbin Zhang",
+   "Hang Lv",
+   "Pengcheng Guo",
+   "Qijie Shao",
+   "Chao Yang",
+   "Lei Xie",
+   "Xin Xu",
+   "Hui Bu",
+   "Xiaoyu Chen",
+   "Chenchen Zeng",
+   "Di Wu",
+   "Zhendong Peng"
+  ],
+  "categories": [],
+  "comment": "",
+  "journal": "",
+  "abstract": "In this paper, we present WenetSpeech, a multi-domain Mandarin corpus consisting of 10000+ hours high-quality labeled speech, 2400+ hours weakly labeled speech, and about 10000 hours unlabeled speech, with 22400+ hours in total. We collect the data from YouTube and Podcast, which covers a variety of speaking styles, scenarios, domains, topics, and noisy conditions. An optical character recognition (OCR) based method is introduced to generate the audio/text segmentation candidates for the YouTube data on its corresponding video captions, while a high-quality ASR transcription system is used to generate audio/text pair candidates for the Podcast data. Then we propose a novel end-to-end label error detection approach to further validate and filter the candidates. We also provide three manually labelled high-quality test sets along with WenetSpeech for evaluation -- Dev for cross-validation purpose in training, Test_Net, collected from Internet for matched test, and Test\\_Meeting, recorded from real meetings for more challenging mismatched test. Baseline systems trained with WenetSpeech are provided for three popular speech recognition toolkits, namely Kaldi, ESPnet, and WeNet, and recognition results on the three test sets are also provided as benchmarks. To the best of our knowledge, WenetSpeech is the current largest open-sourced Mandarin speech corpus with transcriptions, which benefits research on production-level speech recognition.",
+  "url": "https://arxiv.org/abs/2110.03370",
+  "pdf": "https://arxiv.org/pdf/2110.03370",
+  "category": "7-data",
+  "file": "2021-10_WenetSpeech-A-10000-Hours-Multi-domain-Mandarin-Corpus-for-Sp_2110.03370.pdf",
+  "pid": "P80",
+  "venue_short": "arXiv 预印本（WenetSpeech 技术报告）"
+ },
+ {
+  "id": "mswc2021",
+  "title": "Multilingual Spoken Words Corpus",
+  "published": "2021-12-01",
+  "authors": [
+   "Mark Mazumder",
+   "Sharad Chitlangia",
+   "Colby Banbury",
+   "Yiping Kang",
+   "Juan Ciro",
+   "Keith Achorn",
+   "Daniel Galvez",
+   "Mark Sabini",
+   "Peter Mattson",
+   "David Kanter",
+   "Greg Diamos",
+   "Pete Warden",
+   "Josh Meyer",
+   "Vijay Janapa Reddi"
+  ],
+  "url": "https://openreview.net/forum?id=c20jiJ5K2H",
+  "pdf": "https://openreview.net/pdf?id=c20jiJ5K2H",
+  "category": "7-data",
+  "abstract": "The Multilingual Spoken Words Corpus (MSWC) is a large-scale multilingual spoken word corpus containing 23.4 million one-second spoken words across 50 languages, sourced from Common Voice. It supports few-shot keyword spotting, multilingual spoken term detection and related research; each word clip is aligned with its text and language label.",
+  "file": "2021-12_Multilingual-Spoken-Words-Corpus_mswc2021.pdf",
+  "venue": "NeurIPS 2021 Datasets and Benchmarks Track",
+  "pid": "P81",
+  "venue_short": "NeurIPS 2021 Datasets & Benchmarks Track"
+ },
+ {
+  "id": "2112.01757",
+  "version": "2112.01757",
+  "title": "BBS-KWS:The Mandarin Keyword Spotting System Won the Video Keyword Wakeup Challenge",
+  "published": "2021-12-03",
+  "updated": "2021-12-03",
+  "authors": [
+   "Yuting Yang",
+   "Binbin Du",
+   "Yingxin Zhang",
+   "Wenxuan Wang",
+   "Yuke Li"
+  ],
+  "categories": [],
+  "comment": "",
+  "journal": "",
+  "abstract": "This paper introduces the system submitted by the Yidun NISP team to the video keyword wakeup challenge. We propose a mandarin keyword spotting system (KWS) with several novel and effective improvements, including a big backbone (B) model, a keyword biasing (B) mechanism and the introduction of syllable modeling units (S). By considering this, we term the total system BBS-KWS as an abbreviation. The BBS-KWS system consists of an end-to-end automatic speech recognition (ASR) module and a KWS module. The ASR module converts speech features to text representations, which applies a big backbone network to the acoustic model and takes syllable modeling units into consideration as well. In addition, the keyword biasing mechanism is used to improve the recall rate of keywords in the ASR inference stage. The KWS module applies multiple criteria to determine the absence or presence of the keywords, such as multi-stage matching, fuzzy matching, and connectionist temporal classification (CTC) prefix score. To further improve our system, we conduct semi-supervised learning on the CN-Celeb dataset for better generalization. In the VKW task, the BBS-KWS system achieves significant gains over the baseline and won the first place in two tracks.",
+  "url": "https://arxiv.org/abs/2112.01757",
+  "pdf": "https://arxiv.org/pdf/2112.01757",
+  "category": "7-data",
+  "file": "2021-12_BBS-KWS-The-Mandarin-Keyword-Spotting-System-Won-the-Video-Keyw_2112.01757.pdf",
+  "pid": "P82",
+  "venue_short": "arXiv 预印本（VKW 挑战赛冠军系统报告）"
+ },
+ {
+  "id": "2407.16840",
+  "version": "2407.16840v1",
+  "title": "Synth4Kws: Synthesized Speech for User Defined Keyword Spotting in Low Resource Environments",
+  "published": "2024-07-23",
+  "updated": "2024-07-23",
+  "authors": [
+   "Pai Zhu",
+   "Dhruuv Agarwal",
+   "Jacob W. Bartel",
+   "Kurt Partridge",
+   "Hyun Jin Park",
+   "Quan Wang"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.AI"
+  ],
+  "comment": "5 pages, 5 figures, 2 tables The paper is accepted in Interspeech SynData4GenAI 2024 Workshop - https://syndata4genai.org/#call-for-papers",
+  "journal": "Proc. Synthetic Data's Transformative Role in Foundational Speech Models 2024, 11-15",
+  "abstract": "One of the challenges in developing a high quality custom keyword spotting (KWS) model is the lengthy and expensive process of collecting training data covering a wide range of languages, phrases and speaking styles. We introduce Synth4Kws - a framework to leverage Text to Speech (TTS) synthesized data for custom KWS in different resource settings. With no real data, we found increasing TTS phrase diversity and utterance sampling monotonically improves model performance, as evaluated by EER and AUC metrics over 11k utterances of the speech command dataset. In low resource settings, with 50k real utterances as a baseline, we found using optimal amounts of TTS data can improve EER by 30.1% and AUC by 46.7%. Furthermore, we mix TTS data with varying amounts of real data and interpolate the real data needed to achieve various quality targets. Our experiments are based on English and single word utterances but the findings generalize to i18n languages and other keyword types.",
+  "url": "https://arxiv.org/abs/2407.16840",
+  "pdf": "https://arxiv.org/pdf/2407.16840",
+  "category": "7-data",
+  "file": "2024-07_Synth4Kws-Synthesized-Speech-for-User-Defined-Keyword-Spotti_2407.16840.pdf",
+  "pid": "P83",
+  "venue_short": "Interspeech 2024 SynData4GenAI Workshop"
+ },
+ {
+  "id": "2505.14814",
+  "version": "2505.14814v2",
+  "title": "GraphemeAug: A Systematic Approach to Synthesized Hard Negative Keyword Spotting Examples",
+  "published": "2025-05-20",
+  "updated": "2025-05-25",
+  "authors": [
+   "Harry Zhang",
+   "Kurt Partridge",
+   "Pai Zhu",
+   "Neng Chen",
+   "Hyun Jin Park",
+   "Dhruuv Agarwal",
+   "Quan Wang"
+  ],
+  "categories": [
+   "cs.SD",
+   "cs.CL",
+   "eess.AS"
+  ],
+  "comment": "Accepted at Interspeech 2025",
+  "journal": "Proc. Interspeech 2025, 2680-2684",
+  "abstract": "Spoken Keyword Spotting (KWS) is the task of distinguishing between the presence and absence of a keyword in audio. The accuracy of a KWS model hinges on its ability to correctly classify examples close to the keyword and non-keyword boundary. These boundary examples are often scarce in training data, limiting model performance. In this paper, we propose a method to systematically generate adversarial examples close to the decision boundary by making insertion/deletion/substitution edits on the keyword's graphemes. We evaluate this technique on held-out data for a popular keyword and show that the technique improves AUC on a dataset of synthetic hard negatives by 61% while maintaining quality on positives and ambient negative audio data.",
+  "url": "https://arxiv.org/abs/2505.14814",
+  "pdf": "https://arxiv.org/pdf/2505.14814",
+  "category": "7-data",
+  "file": "2025-05_GraphemeAug-A-Systematic-Approach-to-Synthesized-Hard-Negati_2505.14814.pdf",
+  "pid": "P84",
+  "venue_short": "Interspeech 2025"
+ },
+ {
+  "id": "2505.22995",
+  "version": "2505.22995v1",
+  "title": "LLM-Synth4KWS: Scalable Automatic Generation and Synthesis of Confusable Data for Custom Keyword Spotting",
+  "published": "2025-05-29",
+  "updated": "2025-05-29",
+  "authors": [
+   "Pai Zhu",
+   "Quan Wang",
+   "Dhruuv Agarwal",
+   "Kurt Partridge"
+  ],
+  "categories": [
+   "eess.AS",
+   "cs.SD"
+  ],
+  "comment": "",
+  "journal": "Proc. Interspeech 2025, 2675-2679",
+  "abstract": "Custom keyword spotting (KWS) allows detecting user-defined spoken keywords from streaming audio. This is achieved by comparing the embeddings from voice enrollments and input audio. State-of-the-art custom KWS models are typically trained contrastively using utterances whose keywords are randomly sampled from training dataset. These KWS models often struggle with confusing keywords, such as \"blue\" versus \"glue\". This paper introduces an effective way to augment the training with confusable utterances where keywords are generated and grouped from large language models (LLMs), and speech signals are synthesized with diverse speaking styles from text-to-speech (TTS) engines. To better measure user experience on confusable KWS, we define a new northstar metric using the average area under DET curve from confusable groups (c-AUC). Featuring high scalability and zero labor cost, the proposed method improves AUC by 3.7% and c-AUC by 11.3% on the Speech Commands testing set.",
+  "url": "https://arxiv.org/abs/2505.22995",
+  "pdf": "https://arxiv.org/pdf/2505.22995",
+  "category": "7-data",
+  "file": "2025-05_LLM-Synth4KWS-Scalable-Automatic-Generation-and-Synthesis-of_2505.22995.pdf",
+  "pid": "P85",
+  "venue_short": "arXiv 预印本"
+ },
+ {
+  "id": "2509.18004",
+  "version": "2509.18004",
+  "title": "WenetSpeech-Chuan: A Large-Scale Sichuanese Corpus with Rich Annotation for Dialectal Speech Processing",
+  "published": "2025-09-22",
+  "updated": "2025-09-22",
+  "authors": [
+   "Yuhang Dai",
+   "Ziyu Zhang",
+   "Shuai Wang",
+   "Longhao Li",
+   "Zhao Guo",
+   "Tianlun Zuo",
+   "Shuiyuan Wang",
+   "Hongfei Xue",
+   "Chengyou Wang",
+   "Qing Wang",
+   "Xin Xu",
+   "Hui Bu",
+   "Jie Li",
+   "Jian Kang",
+   "Binbin Zhang",
+   "Lei Xie"
+  ],
+  "categories": [],
+  "comment": "4 pages, 5 figures, 4 tables",
+  "journal": "",
+  "abstract": "The scarcity of large-scale, open-source data for dialects severely hinders progress in speech technology, a challenge particularly acute for the widely spoken Sichuanese dialects of Chinese. To address this critical gap, we introduce WenetSpeech-Chuan, a 10,000-hour, richly annotated corpus constructed using our novel Chuan-Pipeline, a complete data processing framework for dialectal speech. To facilitate rigorous evaluation and demonstrate the corpus's effectiveness, we also release high-quality ASR and TTS benchmarks, WenetSpeech-Chuan-Eval, with manually verified transcriptions. Experiments show that models trained on WenetSpeech-Chuan achieve state-of-the-art performance among open-source systems and demonstrate results comparable to commercial services. As the largest open-source corpus for Sichuanese dialects, WenetSpeech-Chuan not only lowers the barrier to research in dialectal speech processing but also plays a crucial role in promoting AI equity and mitigating bias in speech technologies. The corpus, benchmarks, models, and receipts are publicly available on our project page.",
+  "url": "https://arxiv.org/abs/2509.18004",
+  "pdf": "https://arxiv.org/pdf/2509.18004",
+  "category": "7-data",
+  "file": "2025-09_WenetSpeech-Chuan-A-Large-Scale-Sichuanese-Corpus-with-Rich-Annot_2509.18004.pdf",
+  "pid": "P86",
+  "venue_short": "arXiv 预印本"
+ },
+ {
+  "id": "2511.07821",
+  "version": "2511.07821v2",
+  "title": "SynTTS-Commands: A Public Dataset for On-Device KWS via TTS-Synthesized Multilingual Speech",
+  "published": "2025-11-11",
+  "updated": "2025-11-24",
+  "authors": [
+   "Lu Gan",
+   "Xi Li"
+  ],
+  "categories": [
+   "cs.SD"
+  ],
+  "comment": "",
+  "journal": "",
+  "abstract": "The development of high-performance, on-device keyword spotting (KWS) systems for ultra-low-power hardware is critically constrained by the scarcity of specialized, multi-command training datasets. Traditional data collection through human recording is costly, slow, and lacks scalability. This paper introduces SYNTTS-COMMANDS, a novel, multilingual voice command dataset entirely generated using state-of-the-art Text-to-Speech (TTS) synthesis. By leveraging the CosyVoice 2 model and speaker embeddings from public corpora, we created a scalable collection of English and Chinese commands. Extensive benchmarking across a range of efficient acoustic models demonstrates that our synthetic dataset enables exceptional accuracy, achieving up to 99.5\\% on English and 98\\% on Chinese command recognition. These results robustly validate that synthetic speech can effectively replace human-recorded audio for training KWS classifiers. Our work directly addresses the data bottleneck in TinyML, providing a practical, scalable foundation for building private, low-latency, and energy-efficient voice interfaces on resource-constrained edge devices. The dataset and source code are publicly available at https://github.com/lugan113/SynTTS-Commands-Official.",
+  "url": "https://arxiv.org/abs/2511.07821",
+  "pdf": "https://arxiv.org/pdf/2511.07821",
+  "category": "7-data",
+  "file": "2025-11_SynTTS-Commands-A-Public-Dataset-for-On-Device-KWS-via-TTS-S_2511.07821.pdf",
+  "pid": "P87",
+  "venue_short": "arXiv 预印本"
+ }
+]
